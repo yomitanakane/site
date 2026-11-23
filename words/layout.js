@@ -8,7 +8,7 @@
   const K = root.Kana || (typeof require === 'function' ? require('./kana.js') : null);
 
   // 計算方法を変えたら上げる（保存済みの layout.json を使わなくなる）
-  const VERSION = 'L16';
+  const VERSION = 'L17';
 
   /* ================= 単語とタグのつながり ================= */
 
@@ -126,7 +126,7 @@
    *    結びつく単語たちの近く（強い結びつきほど重く見た平均の位置）の、一番近い空いている所に置く。
    *    4語までのタグ・閉じた語群・単語本体のタグは、1語を置いたらほかの単語もすぐ続けて置く
    * 2. 強く結びつく単語が無くなったら、残りのうち強い結びつきの一番多い単語から次のまとまりを始める
-   *    （弱い結びつきの単語の近く。それも無ければ、いま埋まっている円の縁）
+   *    （弱い結びつきの単語の近く。それも無ければ、いま埋まっている範囲の中心から見た縁）
    * 3. 単語本体のタグの単語と、2語のタグの相手を、もう一度すぐ近くへ寄せる
    * hubs[gi]: そのタグと同じ名前の単語（無ければ空）
    * tight[gi]: 閉じた語群か
@@ -200,7 +200,7 @@
     // sx, sy, sw: 結びつく単語の位置の、重みの2乗で重み付けした合計（次に置く目標の位置）
     const att = new Float64Array(n), attS = new Float64Array(n), sx = new Float64Array(n), sy = new Float64Array(n), sw = new Float64Array(n);
     const since = new Float64Array(n); // 初めて強く結びついた順（同じ強さなら早い方を先に）
-    let clock = 0, area = 0, seeds = 0;
+    let clock = 0, area = 0, seeds = 0, mx = 0, my = 0; // mx, my: 置いた単語の位置の合計（中心を求める）
     const GOLD = Math.PI * (3 - Math.sqrt(5));
     const groupsOf = Array.from({ length: n }, () => []);
     groups.forEach((g, gi) => { for (const i of g) groupsOf[i].push(gi); });
@@ -209,6 +209,7 @@
     let qh = 0;
     function settle(i, x, y) {
       xs[i] = x; ys[i] = y; done[i] = 1; mark(i);
+      mx += x; my += y;
       area += (hw[i] + FAR_X) * 2 * (hh[i] + FAR_Y) * 2;
       const a = nb[i];
       for (let k = 0; k < a.length; k += 2) {
@@ -246,7 +247,14 @@
           if (u < 0 || strongTotal[i] > strongTotal[u] + 1e-9 || (Math.abs(strongTotal[i] - strongTotal[u]) <= 1e-9 && att[i] > att[u] + 1e-9)) u = i;
         }
         if (sw[u] > 0) { tx = sx[u] / sw[u]; ty = sy[u] / sw[u]; }
-        else { const r = Math.sqrt(area / Math.PI) * 0.85, a = ++seeds * GOLD; tx = Math.cos(a) * r; ty = Math.sin(a) * r; }
+        else {
+          // 縁は、最初の単語（原点）ではなく、置いた単語全体の中心から測る（全体は片側に偏って広がることがあるため）
+          const r = Math.sqrt(area / Math.PI) * 0.85, a = ++seeds * GOLD;
+          tx = mx / k + Math.cos(a) * r; ty = my / k + Math.sin(a) * r;
+          const [x, y] = spot(u, tx, ty, a, false);
+          settle(u, x, y);
+          continue;
+        }
       } else { tx = sx[u] / sw[u]; ty = sy[u] / sw[u]; }
       const [x, y] = spot(u, tx, ty, Math.atan2(ty, tx), false);
       settle(u, x, y);
