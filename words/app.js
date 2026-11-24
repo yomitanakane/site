@@ -172,6 +172,9 @@
   let hiTag = null; // 強調表示中のタグ
   const bounds = { minX: 0, maxX: 0, minY: 0, maxY: 0 };
   const Z_START = 1.2; // 最初の拡大率
+  // 動き（移動・拡大表示の開閉・フェードなど）の速さ。2 なら元の時間の半分で動く（style.css の transition も同じ割合で短くしてある）
+  const SPEED = 2;
+  const ms = (t) => t / SPEED;
   const cam = { x: 0, y: 0, z: Z_START }; // z: 拡大率
   let W = innerWidth, H = innerHeight, dpr = 1;
 
@@ -347,7 +350,7 @@
     const dist = Math.hypot(t.x - sx, t.y - sy);
     const zoom = Math.abs(Math.log(tz / sz));
     if (dist < 1 && zoom < 0.01) { if (done) done(); return; }
-    const dur = Math.min(zoom < 0.01 ? 700 : 900, 260 + dist * 0.12 + zoom * 300);
+    const dur = ms(Math.min(zoom < 0.01 ? 700 : 900, 260 + dist * 0.12 + zoom * 300));
     const t0 = performance.now();
     const step = (now) => {
       const p = Math.min(1, (now - t0) / dur), e = ease(p);
@@ -374,7 +377,7 @@
 
   function flash(n) {
     n.el.classList.add('flash');
-    setTimeout(() => n.el.classList.remove('flash'), 260);
+    setTimeout(() => n.el.classList.remove('flash'), ms(260));
   }
   function goToWord(w, done) {
     clearHighlight();
@@ -652,7 +655,7 @@
     fillDetail(o);
     fitTitle();
     scroller.scrollTop = 0;
-    scroller.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160, easing: 'ease-out' });
+    scroller.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms(160), easing: 'ease-out' });
   }
 
   const rectKF = (r) => ({ left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', opacity: 1 });
@@ -691,14 +694,14 @@
     scroller.scrollTop = 0;
     panel.style.visibility = 'hidden';
     const to = panel.getBoundingClientRect();
-    backdrop.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 150, easing: 'ease-out' });
+    backdrop.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms(150), easing: 'ease-out' });
     const done = () => {
       panel.style.visibility = '';
-      scroller.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 95, easing: 'ease-out' });
+      scroller.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms(95), easing: 'ease-out' });
       busy = false;
     };
-    if (fromRect) morph(fromRect, to, 155).then(done);
-    else { panel.style.visibility = ''; panel.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 120 }); busy = false; }
+    if (fromRect) morph(fromRect, to, ms(155)).then(done);
+    else { panel.style.visibility = ''; panel.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms(120) }); busy = false; }
   }
 
   function closeDetail(then, quick) {
@@ -708,8 +711,8 @@
     const from = panel.getBoundingClientRect();
     const to = quick ? null : visibleRect(cur && cur.src);
     panel.style.visibility = 'hidden';
-    const fade = backdrop.animate([{ opacity: 1 }, { opacity: 0 }], { duration: quick ? 140 : 200, fill: 'forwards' });
-    morph(from, to, quick ? 140 : 200).then(() => {
+    const fade = backdrop.animate([{ opacity: 1 }, { opacity: 0 }], { duration: ms(quick ? 140 : 200), fill: 'forwards' });
+    morph(from, to, ms(quick ? 140 : 200)).then(() => {
       detail.hidden = true;
       fade.cancel();
       panel.style.visibility = '';
@@ -965,7 +968,7 @@
     if (first) { listEl.hidden = true; return; }
     listEl.classList.add('fade');
     clearTimeout(listTimer);
-    listTimer = setTimeout(() => { listEl.hidden = true; }, 190);
+    listTimer = setTimeout(() => { listEl.hidden = true; }, ms(190));
   }
   const route = () => (isListPath() ? showList() : showMap());
 
@@ -1003,6 +1006,6 @@
     const l = document.getElementById('loading');
     if (!l) return;
     l.classList.add('done');
-    setTimeout(() => l.remove(), 400);
+    setTimeout(() => l.remove(), ms(400));
   }
 })();

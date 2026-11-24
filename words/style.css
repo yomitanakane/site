@@ -30,7 +30,7 @@ a { color: inherit; }
 #loading {
   position: fixed; inset: 0; z-index: 100;
   background: #fff;
-  transition: opacity .3s ease-out;
+  transition: opacity .15s ease-out;
 }
 #loading.done { opacity: 0; pointer-events: none; }
 
@@ -55,7 +55,7 @@ a { color: inherit; }
   line-height: 1.4;
   white-space: nowrap;
   cursor: pointer;
-  transition: background-color .9s, color .9s;
+  transition: background-color .45s, color .45s;
 }
 /* 単語名の「( )」とその中身は少し小さく（layout.js の PAREN_SCALE と同じ倍率） */
 .paren { font-size: .75em; }
@@ -97,7 +97,7 @@ a { color: inherit; }
   /* 絞り込みで縦スクロールバーが出たり消えたりしても、表示が横にずれないよう幅を常に確保する */
   scrollbar-gutter: stable;
   -webkit-overflow-scrolling: touch;
-  transition: opacity .18s;
+  transition: opacity .09s;
 }
 #list.fade { opacity: 0; }
 .bar { position: sticky; top: 0; z-index: 2; background: #fff; }
@@ -224,7 +224,7 @@ select.on { background: #000; color: #fff; }
 .d-rel { display: flex; flex-wrap: wrap; gap: 5px; padding-bottom: 2px; }
 .d-rel .rw { font-size: 13px; padding: 3px 10px; letter-spacing: 0; line-height: 1.4; text-align: left; }
 .d-rel .rw:hover { background: #f0f0f0; color: #000; }
-.panel .scroll { transition: opacity .15s; }
+.panel .scroll { transition: opacity .075s; }
 /* ---------- ABOUT ---------- */
 /* --fs: 文字の大きさ / --lh: 行の高さ（倍率）/ --ch: 飾りの高さ */
 .about { --fs: 16px; --lh: 2.1; --ch: 26px; font-size: var(--fs); line-height: var(--lh); }
@@ -264,7 +264,7 @@ select.on { background: #000; color: #fff; }
 /* ---------- スマホ（縦向き、または横向きで高さの低い画面） ---------- */
 @media (max-width: 600px), (hover: none) and (pointer: coarse) and (max-height: 500px) {
   /* 検索欄：押している間だけ右（ABOUT・WARP・LIST の上）まで広げ、候補も同じ幅で見やすく。ほかの場所を触ると元の幅に戻る */
-  #search { transition: width .2s ease-out, max-width .2s ease-out; }
+  #search { transition: width .1s ease-out, max-width .1s ease-out; }
   #search:focus-within { z-index: 11; width: calc(100vw - 32px); max-width: calc(100vw - 32px); }
   /* 16px 未満だと、iPhone は検索欄を押した時に画面ごと拡大してしまう */
   #q { font-size: 16px; }
