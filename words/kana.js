@@ -27,14 +27,26 @@
     return /[ぁ-ゖー]/.test(c);
   }
 
+  // 読みは2種類以上を半角スラッシュで区切って登録できる（例：りんも/りんぼ）。最初の読みが代表（並べ替え・モーラに使う）
+  function readings(reading) {
+    return String(reading == null ? '' : reading).split(/[\/／]/).map((s) => s.trim()).filter(Boolean);
+  }
+  function firstReading(reading) {
+    return readings(reading)[0] || '';
+  }
+  // 登録する読みの表記に整える（区切りは半角スラッシュ、前後の空白なし）
+  function joinReadings(reading) {
+    return readings(reading).join('/');
+  }
+
   function mora(reading) {
     let n = 0;
-    for (const c of toHira(reading)) if (isKana(c) && !SMALL.has(c)) n++;
+    for (const c of toHira(firstReading(reading))) if (isKana(c) && !SMALL.has(c)) n++;
     return n;
   }
 
   function initial(reading) {
-    for (const c of toHira(reading)) if (isKana(c)) return c;
+    for (const c of toHira(firstReading(reading))) if (isKana(c)) return c;
     return '';
   }
 
@@ -99,7 +111,7 @@
     return best;
   }
 
-  const Kana = { toHira, toReading, isKana, mora, initial, norm, tagKey, visualLength, matchScore };
+  const Kana = { toHira, toReading, isKana, readings, firstReading, joinReadings, mora, initial, norm, tagKey, visualLength, matchScore };
   if (typeof module !== 'undefined' && module.exports) module.exports = Kana;
   else root.Kana = Kana;
 })(this);

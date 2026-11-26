@@ -202,6 +202,7 @@ select.on { background: #000; color: #fff; }
 .d-read { font-size: 10px; color: #555; letter-spacing: .1em; }
 .d-var { font-size: 15px; color: #222; }
 .d-var span + span::before { content: "/"; color: #aaa; margin: 0 .5em; }
+.d-read span + span::before { content: "/"; color: #aaa; margin: 0 .4em; }
 .d-mean { font-size: 15px; line-height: 1.8; }
 .d-mean > div { white-space: pre-wrap; overflow-wrap: anywhere; }
 /* 「>」で始まる行（引用）は薄いグレーの帯 */

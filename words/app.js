@@ -71,19 +71,20 @@
       const w = {
         id: d.id,
         word: d.word,
-        reading: String(r.reading || '').trim(),
+        readings: K.readings(r.reading), // 読みは複数のことがある（最初が代表）
         variants: toArr(r.variants),
         meaning: String(r.meaning || '').trim(),
         links: String(r.links || '').trim(),
         tags: d.tags,
         selfTag: d.selfTag, // 単語そのものがタグ名として使われている場合のタグ
       };
-      w.hira = K.toHira(w.reading || w.word);
-      w.mora = K.mora(w.reading);
-      w.initial = K.initial(w.reading);
+      w.reading = w.readings.join(' / '); // 表示用
+      w.hira = K.toHira(w.readings[0] || w.word);
+      w.mora = K.mora(w.readings[0]);
+      w.initial = K.initial(w.readings[0]);
       w.ini = SMALL_TO_BIG[w.initial] || w.initial;
       w.vlen = K.visualLength(w.word);
-      w.keys = [w.word, w.reading, ...w.variants];
+      w.keys = [w.word, ...w.readings, ...w.variants];
       words.push(w);
       byId.set(w.id, w);
     }
@@ -584,7 +585,11 @@
     noEl.textContent = String(w.no);
     const head = el('div', 'd-head');
     head.append(wordEl('div', 'd-word', w.word));
-    if (w.reading) head.append(el('div', 'd-read', w.reading));
+    if (w.readings.length) {
+      const r = el('div', 'd-read');
+      for (const s of w.readings) r.append(el('span', null, s));
+      head.append(r);
+    }
     if (w.variants.length) {
       const v = el('div', 'd-var');
       for (const s of w.variants) v.append(el('span', null, s));
