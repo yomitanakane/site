@@ -27,7 +27,7 @@
     <div id="list" hidden>
       <div class="bar"><div class="bar-in">
         <div class="controls">
-          <div class="group"><span class="lbl">SORT</span><div class="seg"><button data-sort="kana">あいう</button><button data-sort="mora">モーラ</button><button data-sort="link">タグリンク数</button></div></div>
+          <div class="group"><span class="lbl">SORT</span><div class="seg"><button data-sort="kana">あいう</button><button data-sort="mora">モーラ</button><button data-sort="link">タグリンク数</button><button data-sort="no">登録順</button></div></div>
           <div class="group"><span class="lbl">FILTER</span>
             <div class="sel"><span>モーラ</span><button id="fMora" class="pick">—</button><div id="moraBox" class="kana" hidden></div></div>
             <div class="sel"><span>頭文字</span><button id="fInit" class="pick">—</button><div id="kana" class="kana" hidden></div></div>
@@ -41,7 +41,7 @@
     </div>
     <div id="detail" hidden>
       <div class="backdrop"></div>
-      <div class="wrap"><div class="panel"><button class="gsearch">このワードでGoogle検索</button><button class="close" aria-label="閉じる">×</button><div class="scroll"><div class="body"></div></div></div></div>
+      <div class="wrap"><div class="panel"><button class="gsearch">このワードでGoogle検索</button><button class="close" aria-label="閉じる">×</button><span class="no" hidden></span><div class="scroll"><div class="body"></div></div></div></div>
     </div>
     <div id="ghost" hidden></div>`;
 
@@ -103,6 +103,10 @@
       s.delete(w);
       w.linkCount = s.size;
     }
+    // 登録順の番号（登録日時の古い順に 1 から）
+    words.map((w, i) => [w, String(linkInfo.list[i].raw.created || ''), i])
+      .sort((a, b) => (a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : a[2] - b[2]))
+      .forEach(([w], k) => { w.no = k + 1; });
   }
 
   const kanaCmp = (a, b) => collator.compare(a.hira, b.hira) || collator.compare(a.word, b.word);
@@ -558,6 +562,7 @@
 
   const detail = $('#detail'), backdrop = $('.backdrop', detail), wrap = $('.wrap', detail);
   const panel = $('.panel', detail), scroller = $('.scroll', detail), body = $('.body', detail);
+  const noEl = $('.no', panel); // 右下の登録順の番号
   const ghost = $('#ghost');
   let cur = null, busy = false;
 
@@ -576,6 +581,7 @@
 
   function fillDetail(w) {
     body.textContent = '';
+    noEl.textContent = 'No.' + w.no;
     const head = el('div', 'd-head');
     head.append(wordEl('div', 'd-word', w.word));
     if (w.reading) head.append(el('div', 'd-read', w.reading));
@@ -688,6 +694,7 @@
     cur = state;
     fill();
     gsearch.hidden = !state.w;
+    noEl.hidden = !state.w;
     detail.hidden = false;
     fitTitle();
     fitGuide();
@@ -807,7 +814,7 @@
   // Web フォント（Noto Sans JP）は文字に応じて少しずつ読み込まれ、読み込まれると文字の幅が変わる。
   // 読み込みの前に測った大きさのままだと枠からはみ出すので、読み込まれるたびに測り直す
   if (document.fonts) document.fonts.addEventListener('loadingdone', refit);
-  const SORT_LABEL = { kana: 'あいう', mora: 'モーラ', link: 'タグリンク数' };
+  const SORT_LABEL = { kana: 'あいう', mora: 'モーラ', link: 'タグリンク数', no: '登録順' };
 
   function buildListControls() {
     buildMora();
@@ -914,7 +921,7 @@
       (state.mora == null || w.mora === state.mora) &&
       (!state.initial || w.ini === state.initial) &&
       (!state.tag || w.tags.includes(state.tag) || w.selfTag === state.tag));
-    const key = state.sort === 'mora' ? (w) => w.mora : state.sort === 'link' ? (w) => w.linkCount : null;
+    const key = state.sort === 'mora' ? (w) => w.mora : state.sort === 'link' ? (w) => w.linkCount : state.sort === 'no' ? (w) => w.no : null;
     arr.sort((a, b) => (key ? (key(a) - key(b)) * state.dir || kanaCmp(a, b) : kanaCmp(a, b) * state.dir));
     // タグで絞り込んだ時は、そのタグ名と同じ単語を先頭に
     if (state.tag) arr.sort((a, b) => (b.selfTag === state.tag) - (a.selfTag === state.tag));

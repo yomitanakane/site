@@ -191,6 +191,8 @@ select.on { background: #000; color: #fff; }
   -webkit-overflow-scrolling: touch;
 }
 .panel .gsearch { position: absolute; right: 29px; top: -1px; height: 31px; font-size: 12px; padding: 0 12px; z-index: 1; }
+/* 右下に薄く小さく、登録順の番号 */
+.panel .no { position: absolute; right: 8px; bottom: 5px; font-size: 10px; line-height: 1; letter-spacing: .05em; color: #bbb; pointer-events: none; user-select: none; }
 .panel .close { position: absolute; right: -1px; top: -1px; width: 31px; height: 31px; padding: 0; font-size: 18px; line-height: 1; z-index: 1; }
 .body { text-align: left; display: flex; flex-direction: column; align-items: stretch; gap: 18px; }
 .d-head { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
