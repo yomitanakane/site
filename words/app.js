@@ -581,7 +581,7 @@
 
   function fillDetail(w) {
     body.textContent = '';
-    noEl.textContent = 'No.' + w.no;
+    noEl.textContent = String(w.no);
     const head = el('div', 'd-head');
     head.append(wordEl('div', 'd-word', w.word));
     if (w.reading) head.append(el('div', 'd-read', w.reading));
