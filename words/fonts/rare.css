@@ -1,6 +1,6 @@
 /* まれな字だけのフォント（register/build-rarefont.js が作る。元: Plangothic・Noto Sans SC/TC/HK/KR、どれも SIL Open Font License 1.1 → OFL.txt） */
-/* 𠙺𡆠𡨸𤙭𤯔𥻸𨊣𪮇𪮷𫡰 */
-@font-face { font-family: "WordsRare"; src: url("rare1.woff2?v=g4e61v") format("woff2"); font-display: swap; unicode-range: U+2067A, U+211A0, U+21A38, U+2466D, U+24BD4, U+25EF8, U+282A3, U+2AB87, U+2ABB7, U+2B870; }
+/* 𠙺𡆠𡨸𡽫𤙭𤯔𥻸𨊣𪮇𪮷𫡰 */
+@font-face { font-family: "WordsRare"; src: url("rare1.woff2?v=qi4vdh") format("woff2"); font-display: swap; unicode-range: U+2067A, U+211A0, U+21A38, U+21F6B, U+2466D, U+24BD4, U+25EF8, U+282A3, U+2AB87, U+2ABB7, U+2B870; }
 /* 𛀁 */
 @font-face { font-family: "WordsRare"; src: url("rare2.woff2?v=1wo1z4e") format("woff2"); font-display: swap; unicode-range: U+1B001; }
 /* 龱库汉语盘畓（Noto Sans SC） */
