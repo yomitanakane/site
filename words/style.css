@@ -297,9 +297,24 @@ select.on { background: #000; color: #fff; }
   .controls { gap: 6px; }
   .group { padding: 3px 6px; gap: 6px; }
   .lbl, .sel span, .count { font-size: 12px; letter-spacing: 0; }
+  /* スマホでは「SORT」の文字を出さない（並べ替えのボタンだけで1行に収める） */
+  .g-sort .lbl { display: none; }
+  .group button { white-space: nowrap; }
   .sel span { padding-right: 4px; }
   .group button, select { height: 26px; font-size: 12px; padding: 0 7px; letter-spacing: 0; }
   select, .group .pick { min-width: 40px; }
   #return { height: 34px; font-size: 12px; padding: 0 8px; letter-spacing: .04em; }
   #grid { padding: 0 12px; }
+}
+/* 幅の狭いスマホでも、並べ替えのボタンと RETURN が1行に収まるように */
+@media (max-width: 380px) {
+  .g-sort .seg button { padding: 0 5px; }
+  #return { padding: 0 6px; letter-spacing: 0; }
+}
+@media (max-width: 340px) {
+  .bar-in { padding: 10px 8px; }
+  #grid { padding: 0 8px; }
+  .g-sort { padding: 3px 4px; }
+  .g-sort .seg button { padding: 0 4px; font-size: 11px; }
+  #return { padding: 0 4px; font-size: 11px; }
 }

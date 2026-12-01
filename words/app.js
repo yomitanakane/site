@@ -27,7 +27,7 @@
     <div id="list" hidden>
       <div class="bar"><div class="bar-in">
         <div class="controls">
-          <div class="group"><span class="lbl">SORT</span><div class="seg"><button data-sort="kana">あいう</button><button data-sort="mora">モーラ</button><button data-sort="link">タグリンク数</button><button data-sort="no">登録順</button></div></div>
+          <div class="group g-sort"><span class="lbl">SORT</span><div class="seg"><button data-sort="kana">あいう</button><button data-sort="mora">モーラ</button><button data-sort="link">タグリンク数</button><button data-sort="no">登録順</button></div></div>
           <div class="group"><span class="lbl">FILTER</span>
             <div class="sel"><span>モーラ</span><button id="fMora" class="pick">—</button><div id="moraBox" class="kana" hidden></div></div>
             <div class="sel"><span>頭文字</span><button id="fInit" class="pick">—</button><div id="kana" class="kana" hidden></div></div>
