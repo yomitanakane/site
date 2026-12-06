@@ -226,9 +226,9 @@ select.on { background: #000; color: #fff; }
 .d-tagrow { display: flex; flex-wrap: wrap; gap: 6px; }
 /* タグは黒地で小さめ、単語は白地の枠付きボタン */
 .d-tagrow .tag { font-size: 12px; padding: 3px 10px; border: 1px solid #444; background: #444; color: #fff; line-height: 1.4; letter-spacing: .04em; }
-/* タグとその単語の間・折り返した単語の行の間は詰める（単語の最後の行と次のタグの間は gap 5px ＋ padding 2px のまま） */
+/* タグとその単語の間・単語どうしの間（横並び・折り返した行）は詰める（単語の最後の行と次のタグの間は gap 5px ＋ padding 2px のまま） */
 .d-tagrow + .d-rel { margin-top: -3px; }
-.d-rel { display: flex; flex-wrap: wrap; gap: 2px 5px; padding-bottom: 2px; }
+.d-rel { display: flex; flex-wrap: wrap; gap: 2px; padding-bottom: 2px; }
 .d-rel .rw { font-size: 13px; padding: 3px 10px; letter-spacing: 0; line-height: 1.4; text-align: left; }
 .d-rel .rw:hover { background: #f0f0f0; color: #000; }
 .panel .scroll { transition: opacity .075s; }
