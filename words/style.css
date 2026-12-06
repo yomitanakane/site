@@ -210,10 +210,10 @@ select.on { background: #000; color: #fff; }
 .d-links { font-size: 11px; color: #555; line-height: 1.7; }
 .d-links > div { white-space: pre-wrap; overflow-wrap: anywhere; }
 /* タグと、それに紐づく単語 */
-/* タグ部分は5行ほど（単語ボタン1行 ≒ 31px）まで表示し、残りはこの中だけでスクロール */
+/* タグ部分は7行ほど（単語ボタン1行 ≒ 31px）まで表示し、残りはこの中だけでスクロール */
 .d-tags-in {
   display: flex; flex-direction: column; align-items: flex-start; gap: 5px;
-  max-height: calc(5 * 31px); overflow-y: auto; overscroll-behavior: contain;
+  max-height: calc(7 * 31px); overflow-y: auto; overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
 }
 /* 結ぶ相手のいるタグだけ押せる */
