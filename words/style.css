@@ -197,6 +197,8 @@ select.on { background: #000; color: #fff; }
 .body { text-align: left; display: flex; flex-direction: column; align-items: stretch; gap: 18px; }
 .d-head { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .d-head .d-read + .d-var { margin-top: -4px; }
+/* 読み（別表記）と説明文の間は、.body の gap 18px より少し詰める */
+.body > .d-head + .d-mean { margin-top: -6px; }
 /* --min: 折り返しを避けて小さくする時の下限（app.js の fitTitle） */
 .d-word { --min: 28px; font-size: 39px; font-weight: 500; line-height: 1.2; letter-spacing: .1em; overflow-wrap: anywhere; }
 .d-read { font-size: 10px; color: #555; letter-spacing: .1em; }
@@ -210,10 +212,10 @@ select.on { background: #000; color: #fff; }
 .d-links { font-size: 11px; color: #555; line-height: 1.7; }
 .d-links > div { white-space: pre-wrap; overflow-wrap: anywhere; }
 /* タグと、それに紐づく単語 */
-/* タグ部分は7行ほど（単語ボタン1行 ≒ 31px）まで表示し、残りはこの中だけでスクロール */
+/* タグ部分は7行ほど（単語ボタン1行 ≒ 28px）まで表示し、残りはこの中だけでスクロール */
 .d-tags-in {
   display: flex; flex-direction: column; align-items: flex-start; gap: 5px;
-  max-height: calc(7 * 31px); overflow-y: auto; overscroll-behavior: contain;
+  max-height: calc(7 * 28px + 8px); overflow-y: auto; overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
 }
 /* 結ぶ相手のいるタグだけ押せる */
@@ -224,7 +226,9 @@ select.on { background: #000; color: #fff; }
 .d-tagrow { display: flex; flex-wrap: wrap; gap: 6px; }
 /* タグは黒地で小さめ、単語は白地の枠付きボタン */
 .d-tagrow .tag { font-size: 12px; padding: 3px 10px; border: 1px solid #444; background: #444; color: #fff; line-height: 1.4; letter-spacing: .04em; }
-.d-rel { display: flex; flex-wrap: wrap; gap: 5px; padding-bottom: 2px; }
+/* タグとその単語の間・折り返した単語の行の間は詰める（単語の最後の行と次のタグの間は gap 5px ＋ padding 2px のまま） */
+.d-tagrow + .d-rel { margin-top: -3px; }
+.d-rel { display: flex; flex-wrap: wrap; gap: 2px 5px; padding-bottom: 2px; }
 .d-rel .rw { font-size: 13px; padding: 3px 10px; letter-spacing: 0; line-height: 1.4; text-align: left; }
 .d-rel .rw:hover { background: #f0f0f0; color: #000; }
 .panel .scroll { transition: opacity .075s; }

@@ -378,6 +378,8 @@
     if (!hiTag) return;
     hiTag = null;
     render();
+    // 戻る操作以外で強調が消えた時は、今の履歴からもタグを外す（戻った時に、消えた強調が戻らないように）
+    if (!applying && view === 'map' && hs().tag) replaceH({ tag: null });
   }
 
   function flash(n) {
@@ -466,7 +468,10 @@
     drag = null;
     pinch = null;
     mapEl.classList.remove('dragging');
-    if (d && e.type === 'pointerup' && !d.moved && d.node) openFromNode(byId.get(d.node.dataset.id));
+    if (d && e.type === 'pointerup' && !d.moved && d.node) {
+      const w = byId.get(d.node.dataset.id);
+      if (!busy && w) { pushH({ word: w.id, d: 1, about: false, tag: null }); openFromNode(w); }
+    }
     // スマホで払うように離したら、その速さで少し滑らせる（直前 100ms の動きから速さを出す）
     else if (d && d.touch && d.moved && d.track && e.type === 'pointerup') {
       const a = d.track[0], b = d.track[d.track.length - 1];
@@ -625,7 +630,7 @@
       groups.get(key).tags.push(tag);
     }
     if (groups.size) {
-      // タグ部分は5行ほどの高さで、それより多ければこの中だけでスクロール
+      // タグ部分は7行ほどの高さで、それより多ければこの中だけでスクロール
       const outer = el('div', 'd-tags'), box = el('div', 'd-tags-in');
       outer.append(box);
       for (const { tags, list } of groups.values()) {
@@ -633,7 +638,7 @@
         for (const tag of tags) {
           if (!list.length) { row.append(el('span', 'tag', tag)); continue; }
           const b = el('button', 'tag', tag);
-          b.addEventListener('click', () => showTag(tag));
+          b.addEventListener('click', () => { if (!busy) { pushH({ word: null, d: 0, about: false, tag }); showTag(tag); } });
           row.append(b);
         }
         box.append(row);
@@ -641,9 +646,11 @@
         const ws = el('div', 'd-rel');
         for (const o of list) {
           const b = wordEl('button', 'rw', o.word);
+          // 関連する単語へ移る（戻ると1つ前の単語に戻る）
           b.addEventListener('click', () => {
-            if (view === 'list') swapDetail(o);
-            else closeDetail(() => goToWord(o, () => openFromNode(o)), true);
+            if (busy) return;
+            pushH({ word: o.id, d: (hs().d || 0) + 1, about: false, tag: view === 'list' ? state.tag : null });
+            moveToWord(o);
           });
           ws.append(b);
         }
@@ -651,6 +658,12 @@
       }
       body.append(outer);
     }
+  }
+
+  // 開いている拡大表示を別の単語に切り替える（マップでは一度閉じ、その単語へ移ってから開く）
+  function moveToWord(o) {
+    if (view === 'list') swapDetail(o);
+    else closeDetail(() => goToWord(o, () => { if (hs().word === o.id) openFromNode(o); }), true);
   }
 
   // タグを押した時：マップではそのタグの線を強調して全体が映る位置へ、一覧ではそのタグで絞り込む
@@ -741,13 +754,21 @@
     busy = false;
   }
 
-  $('.close', panel).addEventListener('click', () => closeDetail());
+  // ×・外側・Esc で閉じる：拡大表示を開く前の履歴まで戻る（閉じた後にブラウザの「進む」で開き直せる）
+  function userClose() {
+    if (busy || detail.hidden) return;
+    const n = hs().d || 0;
+    if (n > 0) { history.go(-n); return; }
+    replaceH({ word: null, d: 0, about: false });
+    closeDetail();
+  }
+  $('.close', panel).addEventListener('click', userClose);
   const gsearch = $('.gsearch', panel);
   gsearch.addEventListener('click', () => {
     if (cur && cur.w) window.open('https://www.google.com/search?q=' + encodeURIComponent(cur.w.word), '_blank', 'noopener');
   });
-  wrap.addEventListener('click', (e) => { if (e.target === wrap) closeDetail(); });
-  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !detail.hidden) closeDetail(); });
+  wrap.addEventListener('click', (e) => { if (e.target === wrap) userClose(); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !detail.hidden) userClose(); });
 
   /* ================= ABOUT ================= */
 
@@ -796,10 +817,15 @@
     }
   }
   addEventListener('resize', () => { if (!detail.hidden) { fitTitle(); fitGuide(); } });
-  $('#about').addEventListener('click', (e) => {
-    const b = e.currentTarget;
-    openPanel(fillAbout, { w: null, src: b }, b.getBoundingClientRect());
+  $('#about').addEventListener('click', () => {
+    if (busy) return;
+    pushH({ word: null, d: 1, about: true });
+    openAbout();
   });
+  function openAbout() {
+    const b = $('#about');
+    openPanel(fillAbout, { w: null, src: b }, b.getBoundingClientRect());
+  }
 
   /* ================= LIST ================= */
 
@@ -865,7 +891,7 @@
     document.addEventListener('click', (e) => {
       for (const box of [kanaBox, moraBox]) if (!box.hidden && !box.contains(e.target)) box.hidden = true;
     });
-    fTag.addEventListener('click', () => { state.tag = null; renderList(true); });
+    fTag.addEventListener('click', () => { pushH({ tag: null }); state.tag = null; renderList(true); });
     $$('[data-sort]', listEl).forEach((b) => b.addEventListener('click', () => {
       const s = b.dataset.sort;
       if (state.sort === s) state.dir = -state.dir;
@@ -933,7 +959,11 @@
     const frag = document.createDocumentFragment();
     listCells.clear();
     for (const w of arr) {
-      const c = cellFor(w, (c) => openDetail(w, c.getBoundingClientRect(), c));
+      const c = cellFor(w, (c) => {
+        if (busy) return;
+        pushH({ word: w.id, d: 1, about: false });
+        openDetail(w, c.getBoundingClientRect(), c);
+      });
       listCells.set(w.id, c);
       frag.append(c);
     }
@@ -984,15 +1014,81 @@
   }
   const route = () => (isListPath() ? showList() : showMap());
 
+  /*
+   * 戻る・進む：単語を開く・関連する単語へ移る・タグを押す・LIST へ移る たびにブラウザの履歴を1つ積み、
+   * ブラウザの戻る（ボタン・Alt+←・マウスの戻るボタン）や Ctrl+Z で1つ前の表示に戻す。
+   * 履歴に持たせるもの：
+   *   i: 何番目の履歴か / word: 開いている単語の id / about: ABOUT を開いているか
+   *   d: 拡大表示を開いてから積んだ数（閉じる時はこの数だけ戻る）
+   *   tag: マップで強調しているタグ・一覧で絞り込んでいるタグ / li: LIST に入った時の履歴の番号（RETURN でそこまで戻る）
+   */
+  let applying = false;
+  function hs() { return history.state || {}; }
+  function pushH(patch, url) {
+    const s = hs();
+    history.pushState({ ...s, ...patch, i: (s.i || 0) + 1 }, '', url || location.href);
+  }
+  function replaceH(patch) { history.replaceState({ ...hs(), ...patch }, '', location.href); }
+
+  // 今の履歴の中身に合わせて表示をそろえる
+  function applyState() {
+    // 開閉のアニメーション中は、終わってからそろえる
+    if (busy) { setTimeout(applyState, 40); return; }
+    const s = hs();
+    applying = true;
+    try {
+      route();
+      if (view === 'list') {
+        if ((state.tag || null) !== (s.tag || null)) { state.tag = s.tag || null; renderList(true); }
+      } else if ((s.tag || null) !== hiTag) {
+        if (s.tag) highlightTag(s.tag); else clearHighlight();
+      }
+      const w = s.word ? byId.get(s.word) : null;
+      if (s.about) {
+        if (detail.hidden) openAbout();
+        else if (cur && cur.w) closeDetail(openAbout, true);
+      } else if (!w) {
+        if (!detail.hidden) closeDetail();
+      } else if (detail.hidden) {
+        if (view === 'list') {
+          const c = listCells.get(w.id);
+          if (c) c.scrollIntoView({ block: 'nearest' });
+          openDetail(w, c ? c.getBoundingClientRect() : null, c || null);
+        } else goToWord(w, () => { if (hs().word === w.id && detail.hidden) openFromNode(w); });
+      } else if (!cur || cur.w !== w) moveToWord(w);
+    } finally {
+      applying = false;
+    }
+  }
+
   $('#toList').addEventListener('click', () => {
-    history.pushState({ fromMap: true }, '', BASE + 'list');
+    if (busy) return;
+    const i = (hs().i || 0) + 1;
+    pushH({ word: null, d: 0, about: false, tag: state.tag, li: i }, BASE + 'list');
     showList();
   });
   $('#return').addEventListener('click', () => {
-    if (history.state && history.state.fromMap) history.back();
-    else { history.pushState(null, '', BASE); showMap(); }
+    const s = hs();
+    // LIST にマップから入った時は、入る前の履歴まで戻る
+    if (s.li && s.i >= s.li) history.go(s.li - s.i - 1);
+    else { pushH({ word: null, d: 0, about: false, tag: null, li: null }, BASE); applyState(); }
   });
-  addEventListener('popstate', route);
+  addEventListener('popstate', applyState);
+  // Ctrl+Z（Mac は ⌘Z）で戻る、Ctrl+Y・Ctrl+Shift+Z で進む（入力欄の中では、ふつうの取り消しのまま）
+  addEventListener('keydown', (e) => {
+    if (!(e.ctrlKey || e.metaKey) || e.altKey || e.isComposing) return;
+    const t = e.target;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    const k = e.key.toLowerCase();
+    if (k === 'z' && !e.shiftKey) {
+      e.preventDefault();
+      // このサイトで積んだ履歴が無い時は何もしない（前のサイトへ戻ってしまわないように）
+      if ((hs().i || 0) > 0) history.back();
+    } else if (k === 'y' || (k === 'z' && e.shiftKey)) {
+      e.preventDefault();
+      history.forward();
+    }
+  });
 
   /* ================= 起動 ================= */
 
@@ -1007,6 +1103,8 @@
       raw = Array.isArray(raw) ? raw : (raw && raw.words) || [];
       prepare(raw);
       buildListControls();
+      // 読み込み直した時は、前に開いていた拡大表示・タグの強調は持ち越さない
+      replaceH({ word: null, d: 0, about: false, tag: null });
       route();
       buildMap(raw, saved);
     })
