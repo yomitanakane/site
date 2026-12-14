@@ -108,9 +108,12 @@
     words.map((w, i) => [w, String(linkInfo.list[i].raw.created || ''), i])
       .sort((a, b) => (a[1] < b[1] ? -1 : a[1] > b[1] ? 1 : a[2] - b[2]))
       .forEach(([w], k) => { w.no = k + 1; });
+    // 五十音順の順位（並べ替えのたびに文字列を比べ直すと重いので、最初に一度だけ決めておく）
+    [...words].sort(kanaCmpStr).forEach((w, k) => { w.kana = k; });
   }
 
-  const kanaCmp = (a, b) => collator.compare(a.hira, b.hira) || collator.compare(a.word, b.word);
+  const kanaCmpStr = (a, b) => collator.compare(a.hira, b.hira) || collator.compare(a.word, b.word);
+  const kanaCmp = (a, b) => a.kana - b.kana;
   // タグの単語一覧（そのタグ名と同じ単語は常に先頭）
   function membersOf(tag) {
     const heads = words.filter((w) => w.selfTag === tag);
@@ -138,7 +141,9 @@
   }
   // 枠に収まらない単語だけ文字を小さくし、それでも収まらなければ折り返す
   function fitCells(root) {
-    const cells = [...root.querySelectorAll('.cell')];
+    fitCellList([...root.querySelectorAll('.cell')]);
+  }
+  function fitCellList(cells) {
     if (!cells.length) return;
     cells.forEach((c) => c.classList.remove('s-m', 's-s'));
     const cs = getComputedStyle(cells[0]);
@@ -198,7 +203,7 @@
       const bw = Layout.boxWidth(w.word), bh = Layout.BOX_H;
       e.style.transform = `translate(${Math.round(x - bw / 2)}px, ${Math.round(y - bh / 2)}px)`;
       frag.appendChild(e);
-      const n = { w, el: e, x, y, bw, bh };
+      const n = { w, el: e, x, y, bw, bh, vis: true };
       nodeById.set(w.id, n);
       return n;
     });
@@ -282,10 +287,68 @@
     }
   }
 
+  /*
+   * 大きく縮小した時（文字が 3〜4px 程度で読めない大きさの時）は、単語の要素を隠し、枠と文字を線と同じ canvas に描く。
+   * 画面に数百〜2000語以上が入ると、要素のままでは1コマの描き直しに数百msかかるため
+   */
+  const Z_FAR = 0.25;
+  let far = false;
   function paint() {
     const z = cam.z;
     world.style.transform = `translate3d(${Math.round(W / 2 - cam.x * z)}px, ${Math.round(H / 2 - cam.y * z)}px, 0) scale(${z})`;
+    const f = z < Z_FAR;
+    if (f !== far) { far = f; world.style.visibility = f ? 'hidden' : ''; }
+    if (!far) cullNodes();
     drawLines();
+    if (far) drawNodes();
+  }
+  let nodeFont = '';
+  function drawNodes() {
+    const z = cam.z, ox = Math.round(W / 2 - cam.x * z), oy = Math.round(H / 2 - cam.y * z);
+    const m = 20;
+    if (!nodeFont && nodes.length) nodeFont = getComputedStyle(nodes[0].el).fontFamily;
+    const vis = nodes.filter((n) => {
+      const x = ox + n.x * z, y = oy + n.y * z, hw = n.bw * z / 2, hh = n.bh * z / 2;
+      return x + hw > -m && x - hw < W + m && y + hh > -m && y - hh < H + m;
+    });
+    // 要素の時と同じ位置（左上を整数に丸めた位置）に、白地・黒枠の箱を描く
+    const box = (n) => [ox + Math.round(n.x - n.bw / 2) * z, oy + Math.round(n.y - n.bh / 2) * z, n.bw * z, n.bh * z];
+    ctx.beginPath();
+    for (const n of vis) ctx.rect(...box(n));
+    ctx.fillStyle = '#fff';
+    ctx.fill();
+    ctx.strokeStyle = '#000';
+    ctx.lineWidth = z;
+    ctx.stroke();
+    // 文字（左右の余白 10px ＋ 枠 1px の内側から、上下の中央に）。
+    // 文字の大きさは 0.5px 刻みにそろえる（大きさが変わるたびに全部の字の形を作り直すと、1コマに 100ms 以上かかるため）
+    ctx.fillStyle = '#000';
+    ctx.font = `${Math.max(1, Math.round(14 * z * 2) / 2)}px ${nodeFont}`;
+    ctx.textBaseline = 'middle';
+    for (const n of vis) {
+      const [x, y, , h] = box(n);
+      ctx.fillText(n.w.word, x + 11 * z, y + h / 2);
+    }
+  }
+  // 大きく縮小した時（要素を隠している時）に、画面上の点にある単語を探す
+  function nodeAt(sx, sy) {
+    const z = cam.z, wx = cam.x + (sx - W / 2) / z, wy = cam.y + (sy - H / 2) / z;
+    return nodes.find((n) => Math.abs(wx - n.x) <= n.bw / 2 && Math.abs(wy - n.y) <= n.bh / 2) || null;
+  }
+  /*
+   * 画面の外にある単語は隠す（描かない）。
+   * 単語が2000語を超え、移動・拡大のたびに全部の単語を描き直すと1コマに数百msかかって重くなるため。
+   * 画面の端から少し外（CULL_MARGIN 画面px）までは出しておき、動かした時に端が欠けて見えないようにする
+   */
+  const CULL_MARGIN = 80;
+  function cullNodes() {
+    const z = cam.z, m = CULL_MARGIN / z;
+    const l = cam.x - W / 2 / z - m, r = cam.x + W / 2 / z + m;
+    const t = cam.y - H / 2 / z - m, b = cam.y + H / 2 / z + m;
+    for (const n of nodes) {
+      const v = n.x + n.bw / 2 > l && n.x - n.bw / 2 < r && n.y + n.bh / 2 > t && n.y - n.bh / 2 < b;
+      if (v !== n.vis) { n.vis = v; n.el.hidden = !v; }
+    }
   }
   let rafId = 0;
   const render = () => { if (!rafId) rafId = requestAnimationFrame(() => { rafId = 0; paint(); }); };
@@ -468,8 +531,9 @@
     drag = null;
     pinch = null;
     mapEl.classList.remove('dragging');
-    if (d && e.type === 'pointerup' && !d.moved && d.node) {
-      const w = byId.get(d.node.dataset.id);
+    const hitNode = d && e.type === 'pointerup' && !d.moved ? (d.node ? nodeById.get(d.node.dataset.id) : far ? nodeAt(e.clientX, e.clientY) : null) : null;
+    if (hitNode) {
+      const w = hitNode.w;
       if (!busy && w) { pushH({ word: w.id, d: 1, about: false, tag: null }); openFromNode(w); }
     }
     // スマホで払うように離したら、その速さで少し滑らせる（直前 100ms の動きから速さを出す）
@@ -832,12 +896,14 @@
   const listEl = $('#list'), grid = $('#grid');
   const fMora = $('#fMora'), fInit = $('#fInit'), fTag = $('#fTag'), kanaBox = $('#kana'), moraBox = $('#moraBox');
   const state = { sort: 'kana', dir: 1, mora: null, initial: null, tag: null };
-  const listCells = new Map();
-  let fitTimer = 0;
+  const listCells = new Map(); // いま一覧に出ている単語の枠
+  const cellCache = new Map(); // 作った単語の枠（単語の id → 枠）
+  let fitTimer = 0, fitAll = false;
   const refit = () => {
     clearTimeout(fitTimer);
     fitTimer = setTimeout(() => {
       if (!listEl.hidden) fitCells(grid);
+      else fitAll = true; // 一覧を隠している間は測れないので、次に出した時に全部やり直す
       if (!detail.hidden) fitTitle();
     }, 120);
   };
@@ -956,14 +1022,21 @@
     arr.sort((a, b) => (key ? (key(a) - key(b)) * state.dir || kanaCmp(a, b) : kanaCmp(a, b) * state.dir));
     // タグで絞り込んだ時は、そのタグ名と同じ単語を先頭に
     if (state.tag) arr.sort((a, b) => (b.selfTag === state.tag) - (a.selfTag === state.tag));
+    // 単語の枠は一度だけ作り、並べ替え・絞り込みでは並び順だけを変える（毎回作り直すと 2000語以上で重いため）
     const frag = document.createDocumentFragment();
     listCells.clear();
+    const fresh = [];
     for (const w of arr) {
-      const c = cellFor(w, (c) => {
-        if (busy) return;
-        pushH({ word: w.id, d: 1, about: false });
-        openDetail(w, c.getBoundingClientRect(), c);
-      });
+      let c = cellCache.get(w.id);
+      if (!c) {
+        c = cellFor(w, (c) => {
+          if (busy) return;
+          pushH({ word: w.id, d: 1, about: false });
+          openDetail(w, c.getBoundingClientRect(), c);
+        });
+        cellCache.set(w.id, c);
+        fresh.push(c);
+      }
       listCells.set(w.id, c);
       frag.append(c);
     }
@@ -971,7 +1044,10 @@
     grid.append(frag);
     // 表示中（絞り込み後）の単語の数
     $('#count').textContent = arr.length === 1 ? '1 word' : `${arr.length} words`;
-    fitCells(grid);
+    // 文字の大きさの調整は、初めて出した枠だけ（画面の幅・フォントが変わった時は refit で全部やり直す）
+    if (listEl.hidden) fitAll = true;
+    else if (fitAll) { fitAll = false; fitCells(grid); }
+    else fitCellList(fresh);
     $$('[data-sort]', listEl).forEach((b) => {
       const on = b.dataset.sort === state.sort;
       b.classList.toggle('on', on);
