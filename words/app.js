@@ -961,7 +961,8 @@
     $$('[data-sort]', listEl).forEach((b) => b.addEventListener('click', () => {
       const s = b.dataset.sort;
       if (state.sort === s) state.dir = -state.dir;
-      else { state.sort = s; state.dir = 1; }
+      // 登録順は、最初は新しい単語が上（もう一度押すと古い順）。ほかは小さい順・五十音順から
+      else { state.sort = s; state.dir = s === 'no' ? -1 : 1; }
       renderList(true);
     }));
   }
