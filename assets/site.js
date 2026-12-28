@@ -79,7 +79,8 @@
      doc：いま出しているもの / at：このページに来てから何番目の履歴か / top：最初の画面から来たか */
   var name = document.title, doc = '', at = 0, top = false, url = '';
   function page(id) {
-    var a = $('.txt[data-page="' + id + '"]'); if (!a) return;
+    var a = $$('.txt').filter(function (t) { return t.dataset.page === id || t.dataset.id === id; })[0]; if (!a) return false;
+    id = a.dataset.page;
     if (a.dataset.title && !editing) document.title = a.dataset.title + ' - ' + name;
     doc = id; only($$('.txt'), function (t) { return t.dataset.page === id; });
     $$('[data-doc]').forEach(function (b) {
@@ -87,6 +88,7 @@
       b.classList.toggle('on', on);
       if (on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
     });
+    return true;
   }
 
   function note(how, hash) { mark(how, { doc: doc, at: at, top: top }, hash); url = location.href; }
@@ -260,7 +262,16 @@
   }
   addEventListener('scroll', dock, { passive: true }); addEventListener('resize', dock); addEventListener('load', dock);
 
+  /* 前の .html の付いたURLで開いた時は、付かないURLに直す。書き出したファイルをこの PC で直接開いた時は、逆にリンクへ .html を付ける */
+  function tidy() {
+    if (location.protocol === 'file:') $$('a[href]').forEach(function (a) {
+      var m = /^(\.\/|[\w-]+)(#.*)?$/.exec(a.getAttribute('href')); if (m) a.setAttribute('href', (m[1] === './' ? 'index' : m[1]) + '.html' + (m[2] || ''));
+    });
+    else if (/\.html$/.test(location.pathname)) try { history.replaceState(history.state, '', location.pathname.replace(/(\/index)?\.html$/, function (x, i) { return i ? '/' : ''; }) + location.hash); } catch (e) { }
+  }
+
   function start() {
+    if (!editing) tidy();
     var c = $('.qa [aria-current]');
     var s = editing ? null : history.state, d = $('.txt:not([hidden])');
     if (c) {
@@ -272,8 +283,9 @@
     snap(); noise(); boot(); if ($('.page')) requestAnimationFrame(bubbles);
     if (d) {
       doc = d.dataset.page; if (s && s.doc) { at = s.at; top = s.top; } else top = !editing && fromHome();
-      if (s && s.doc && (at || location.hash)) page(s.doc); else if (location.hash) page(hashId());
-      if (!editing) note('replaceState');
+      var hit = location.hash && page(hashId()); if (!hit && s && s.doc && at) page(s.doc);
+      /* 番号のURLで開いた時は、決めたURLに直す */
+      if (!editing) note('replaceState', hit ? '#' + doc : undefined);
     }
   }
   if (!editing) addEventListener('popstate', function (e) { if (hist.length) backFolder(e.state); else if (doc) backDoc(e.state); });
