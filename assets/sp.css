@@ -83,12 +83,15 @@ html.p-docs{font-size:max(13px,var(--base)*.875)}
 .txt table{width:100%}
 .txt th,.txt td{padding:4px 6px 5px}
 .txt{padding:16px 14px 36px;line-height:1.75}
-/* 本文を読む幅がなくなるので、スマホでは一覧を上、本文を下に置く */
-.cb{grid-template-columns:minmax(0,1fr);grid-template-rows:fit-content(30%) minmax(0,1fr)}
-.cl{border-right:0;border-bottom:var(--u) solid var(--k);padding:4px;max-height:30vh}
-.ci{padding:6px 9px 7px}
 }
-/* スマートフォン（縦・横）：記事の画像と動画は、決めた大きさにかかわらず横いっぱい */
+/* スマートフォン（縦・横）：記事のページ。画像と動画は、決めた大きさにかかわらず横いっぱい */
 @media (max-width:760px),(max-height:500px){
+/* 本文を読む幅がなくなるので、スマホでは一覧と記事を別の画面にする。記事を出している間は html に read が付く（site.js の view） */
+.cb{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.cl{border-right:0;padding:6px}
+.ci{padding:10px 10px 11px}
+.ci.on{background:none;color:inherit}
+html:not(.read) .ct,.read .cl,.read .menu:has(.ls) span{display:none}
+.read .menu .ls{display:block;margin-left:0}
 .txt figure{width:100%}
 }

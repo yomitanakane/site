@@ -22,7 +22,7 @@
   function hold(on) { if (!editing) try { history.scrollRestoration = on ? 'manual' : 'auto'; } catch (e) { } }
   /* 並んだものの1つだけを出す。それぞれのスクロールの位置は覚えておく */
   function only(list, on) {
-    list.forEach(function (e) { if (!editing && !e.hidden && !on(e)) e._top = e.scrollTop; });
+    list.forEach(function (e) { if (!editing && !e.hidden && !on(e) && e.clientHeight) e._top = e.scrollTop; });
     list.forEach(function (e) { var was = e.hidden; e.hidden = !on(e); if (!editing && was && !e.hidden) e.scrollTop = e._top || 0; });
   }
 
@@ -76,12 +76,12 @@
   }
 
   /* ---------- テキストファイル・記事の切り替え ----------
-     doc：いま出しているもの / at：このページに来てから何番目の履歴か / top：最初の画面から来たか */
-  var name = document.title, doc = '', at = 0, top = false, url = '';
+     doc：いま出しているもの / at：このページに来てから何番目の履歴か / top：最初の画面から来たか
+     read：記事を選んで開いているか（スマホでは、選ぶまで一覧だけを出す） / up：一覧がいくつ前の履歴にあるか（0 は無い） */
+  var name = document.title, doc = '', at = 0, top = false, url = '', read = false, up = 0;
   function page(id) {
     var a = $$('.txt').filter(function (t) { return t.dataset.page === id || t.dataset.id === id; })[0]; if (!a) return false;
     id = a.dataset.page;
-    if (a.dataset.title && !editing) document.title = a.dataset.title + ' - ' + name;
     doc = id; only($$('.txt'), function (t) { return t.dataset.page === id; });
     $$('[data-doc]').forEach(function (b) {
       var on = b.dataset.doc === id;
@@ -91,13 +91,25 @@
     return true;
   }
 
-  function note(how, hash) { mark(how, { doc: doc, at: at, top: top }, hash); url = location.href; }
+  /* 一覧（false）と記事（true）の切り替え。見た目が変わるのはスマホだけ。それぞれのスクロールの位置は覚えておく */
+  function view(on) {
+    var a = $('.txt:not([hidden])'), l = $('.cl'), h = document.documentElement.classList;
+    if (!editing) document.title = (on && a && a.dataset.title ? a.dataset.title + ' - ' : '') + name;
+    if (!l || h.contains('read') === on) return;
+    [l, a].forEach(function (e) { if (e && e.clientHeight) e._top = e.scrollTop; });
+    h.toggle('read', on);
+    [l, a].forEach(function (e) { if (e && e.clientHeight) e.scrollTop = e._top || 0; });
+  }
+  function next() { return read ? (up ? up + 1 : 0) : 1; }
+
+  function note(how, hash) { mark(how, { doc: doc, at: at, top: top, read: read, up: up }, hash); url = location.href; }
   function hashId() { try { return decodeURIComponent(location.hash.slice(1)); } catch (e) { return ''; } }
   function backDoc(s) {
-    if (s && s.doc) { at = s.at; top = s.top; page(s.doc); url = location.href; return; }
+    if (s && s.doc) { at = s.at; top = s.top; read = !!s.read; up = s.up || 0; page(s.doc); view(read); url = location.href; return; }
     /* 本文の中のリンクなどで # が変わった時 */
-    if (location.href !== url) at++;
-    page(hashId()); note('replaceState');
+    var moved = location.href !== url; if (moved) at++;
+    if (page(hashId())) { if (moved) up = next(); read = true; } else if (!location.hash) { read = false; up = 0; }
+    note('replaceState'); view(read);
   }
 
   document.addEventListener('click', function (e) {
@@ -115,8 +127,18 @@
     else if ((el = t.closest('[data-doc]'))) {
       /* Ctrl クリックなどは、ふつうのリンクとして新しいタブで開く */
       if (!editing && el.href && (e.ctrlKey || e.metaKey || e.shiftKey)) return;
-      e.preventDefault(); var id = el.dataset.doc; if (editing) { page(id); return; }
-      if (id !== doc) { doc = id; at++; note('pushState', '#' + id); page(id); }
+      e.preventDefault(); var id = el.dataset.doc; if (editing) { page(id); view(true); return; }
+      /* スマホの一覧から開く時は、いつも記事の先頭から */
+      var fresh = !read && !!$('.cl') && !$('.ct').clientHeight;
+      if (fresh) $$('.txt').forEach(function (a) { if (a.dataset.page === id) a._top = 0; });
+      if (fresh || id !== doc) { up = next(); read = true; doc = id; at++; note('pushState', '#' + id); page(id); view(true); }
+    }
+    else if ((el = t.closest('.ls'))) {
+      if (!editing && (e.ctrlKey || e.metaKey || e.shiftKey)) return;
+      e.preventDefault(); if (editing) { view(false); return; }
+      /* 一覧から来ていれば履歴を戻り、記事を直接開いた時は一覧を足す */
+      if (up && up < 45) history.go(-up); else { read = false; up = 0; at++; note('pushState', location.pathname + location.search); }
+      view(false);
     }
     else if (t.closest('[data-home]')) {
       /* 最初の画面から来ていれば、見ていた場所に戻る。直接開いた時は、ふつうに最初の画面へ */
@@ -282,8 +304,9 @@
     }
     snap(); noise(); boot(); if ($('.page')) requestAnimationFrame(bubbles);
     if (d) {
-      doc = d.dataset.page; if (s && s.doc) { at = s.at; top = s.top; } else top = !editing && fromHome();
+      doc = d.dataset.page; if (s && s.doc) { at = s.at; top = s.top; up = s.up || 0; } else top = !editing && fromHome();
       var hit = location.hash && page(hashId()); if (!hit && s && s.doc && at) page(s.doc);
+      read = editing || !!hit; view(read);
       /* 番号のURLで開いた時は、決めたURLに直す */
       if (!editing) note('replaceState', hit ? '#' + doc : undefined);
     }
@@ -296,7 +319,7 @@
     /* 編集画面で描き直した後に、開いていたフォルダへ戻す */
     restore: function (cat, doc) {
       if (cat && $('.pane[data-pane="' + cat + '"]')) { hist = [cat]; pos = 0; show(cat); }
-      if (doc) page(doc);
+      if (doc) { page(doc); view(true); }
       dock(); snap(); noise();
     }
   };

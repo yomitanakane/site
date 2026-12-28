@@ -204,6 +204,7 @@ html.p-docs{overflow:hidden;scrollbar-gutter:auto;background:var(--w1)}
 .note .btns{padding:8px 4px 12px}
 .note .btns a{display:flex;padding:8px;margin:-8px;color:inherit}
 .menu{display:flex;flex-wrap:wrap;gap:4px 28px;padding:8px 18px 9px;border-bottom:var(--u) solid var(--k)}
+.menu .ls{display:none}
 .menu a{margin-left:auto;color:var(--sel);text-underline-offset:.25em}
 .txt{padding:28px 36px 48px;line-height:1.85;overflow-y:scroll;overscroll-behavior:contain}
 /* 文章は読みやすい幅まで。区切り線だけは、左右の余白が同じになるよう端まで引く */
