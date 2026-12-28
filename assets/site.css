@@ -1,0 +1,258 @@
+/* ===== 基本 ===== */
+*,*::before,*::after{box-sizing:border-box}
+/* スクロールバーの場所を常に確保して、ページ・フォルダを切り替えても横にずれないようにする。--u は枠のドット1つぶん（site.js が画面の画素に合わせて整える） */
+/* 重なり：0 泡と白い膜 / 1 丘 / 2 テキスト / 3 後ろの装飾 / 4 ウィンドウ / 5 キャラクター・コラム・設定資料（この順に手前） / 6 フォルダと最下部のバー / 7 手前の装飾 */
+html{--vh:900px;--u:var(--dot);--d:2px;--k:#000;--fh:"SH","SHF","X0","X1","X2","X3",sans-serif;--fb:"SB","SBF","X0","X1","X2","X3",sans-serif;--fch:"CH","CHF","X0","X1","X2","X3",sans-serif;--fcb:"CB","CBF","X0","X1","X2","X3",sans-serif;overflow-y:scroll;scrollbar-gutter:stable;font-size:var(--base);background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+/* ウィンドウの大きさを変えても、配置と大きさは変えない。せまい時は右側を見切れさせて横スクロールにする（1424px は、幅1440pxの画面からスクロールバーを除いた幅）。
+   上下の位置はすべてページの上端からの決まった距離で、画面の高さは使わない。--vh はキャラクターの大きさの基準（編集画面と同じ 900px） */
+html.p-home body{min-width:1424px}
+body{margin:0;color:#000;font-family:var(--fb);font-weight:400;font-synthesis:none;line-height:1.5;text-align:left;overflow-wrap:anywhere;line-break:strict;font-kerning:none}
+body,body *{letter-spacing:var(--ls)}
+/* 小窓の上下の動きにつられて、ページの位置が少しずつずれるのを防ぐ */
+html.p-home{overflow-anchor:none}
+/* はみ出した画像は切り取り、ページの下端を固定する。will-change は文字の輪郭に色がにじむ（ClearType）のを防ぐ */
+.page{position:relative;overflow:hidden;overflow:clip;will-change:transform}
+.popup,.docs{will-change:transform}
+h1,h2,h3,p,ul{margin:0;padding:0;font-size:1rem;font-weight:400}
+ul{list-style:none}
+h2,h3,b,strong,th,.bold,.dh,.qa button[aria-current],.txt .q{font-family:var(--fh);font-weight:700}
+body :is(h2,h3,b,strong,th,.bold,.dh),.dh *,.bold *,h2 *,h3 *,strong *,th *,.qa button[aria-current] *,.txt .q *{letter-spacing:var(--lsh)}
+img{display:block}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+.txt:focus-visible{outline:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+
+/* 部品はすべてドット絵のベクター。--d がドット1つの大きさ */
+.g{display:inline-block;flex:none;width:calc(var(--gw)*var(--d));height:calc(var(--gh)*var(--d));fill:currentColor;shape-rendering:crispEdges}
+.g .s{fill:var(--gf,var(--w1))}
+.fi{display:inline-block;flex:none;width:36px;height:26px;background:center/contain no-repeat}
+.fl{display:inline-block;flex:none;width:29px;height:40px;background:center/contain no-repeat}
+/* ×印：押すとウィンドウが揺れる（押せる範囲は見た目より少し広い） */
+.xb{display:flex;padding:8px;margin:-8px;cursor:pointer}
+.btns{display:flex;gap:16px;align-items:center;flex:none;margin-left:auto}
+
+/* 枠：角を1ドットずつ落としたドットの線（影は使わない） */
+.px{border:var(--u) solid var(--k);background:var(--w1);clip-path:polygon(0 calc(var(--u)*2),var(--u) calc(var(--u)*2),var(--u) var(--u),calc(var(--u)*2) var(--u),calc(var(--u)*2) 0,calc(100% - var(--u)*2) 0,calc(100% - var(--u)*2) var(--u),calc(100% - var(--u)) var(--u),calc(100% - var(--u)) calc(var(--u)*2),100% calc(var(--u)*2),100% calc(100% - var(--u)*2),calc(100% - var(--u)) calc(100% - var(--u)*2),calc(100% - var(--u)) calc(100% - var(--u)),calc(100% - var(--u)*2) calc(100% - var(--u)),calc(100% - var(--u)*2) 100%,calc(var(--u)*2) 100%,calc(var(--u)*2) calc(100% - var(--u)),var(--u) calc(100% - var(--u)),var(--u) calc(100% - var(--u)*2),0 calc(100% - var(--u)*2))}
+.px::after{content:"";position:absolute;z-index:9;inset:0;pointer-events:none;--c:linear-gradient(var(--k),var(--k)) no-repeat;background:var(--c) 0 0/var(--u) var(--u),var(--c) 100% 0/var(--u) var(--u),var(--c) 0 100%/var(--u) var(--u),var(--c) 100% 100%/var(--u) var(--u)}
+.px:focus-visible{outline-offset:calc(var(--u)*-3)}
+
+/* リンク */
+.lk{color:var(--sel);text-decoration:none}
+.lk .lt{text-decoration:underline;text-decoration-thickness:max(1px,.0625em);text-underline-offset:.25em}
+.lk .nw{white-space:nowrap}
+.lk .g-arrow{--d:max(1px,.07em);margin-left:.35em}
+@media (hover:hover){.lk:hover{background:var(--sel);color:#fff}}
+
+/* ===== 1. キャラクターとウィンドウ ===== */
+.stage{position:relative;width:100%;max-width:1400px;margin:0 auto}
+.hero .stage{height:var(--hh)}
+/* 描画の層をいつも同じ組み立てにしておく（will-change）。途中で層が増減すると、重なりの順が一瞬くずれることがある */
+.wins{position:absolute;inset:0;z-index:4;pointer-events:none;will-change:transform}
+.wins>.win{pointer-events:auto}
+/* 読み込みが終わるまでキャラクターは出さない。出る時は背景と同じ色の影絵と交互に点滅する（site.js の blink） */
+.boot .chara{visibility:hidden}
+/* 上端 --t と高さ（--hv × 画面の高さ + --hp）は render.js の charaTop が決める。リンクの上に重なっても押せるよう、カーソルは素通しにする */
+.chara{will-change:transform;position:absolute;z-index:5;left:calc(var(--x)*1%);height:calc(var(--vh)*var(--hv) + var(--hp));top:calc(var(--vh)*var(--t) + var(--off));transform:translateX(-50%);pointer-events:none}
+.chara img{height:100%;width:auto;max-width:none}
+.win{position:absolute;z-index:2;left:calc((100% - var(--w))*var(--x)/100);left:round(calc((100% - var(--w))*var(--x)/100),1px);top:var(--y);width:var(--w);max-width:100%}
+.tb{display:flex;align-items:center;gap:12px;padding:4px 8px 5px 10px;border-bottom:var(--u) solid var(--k);background:var(--w2)}
+.tb h2{min-width:0;line-height:1.4}
+.win .tb{padding:1px 8px 2px 9px}
+.win .tb h2{font-size:.875rem;line-height:1.3}
+.win .xb{--d:var(--d2)}
+.wb{--is:32px;display:flex;align-items:center;gap:calc(var(--fs)*.3 + 8px);padding:12px 12px 14px;font-size:var(--fs);line-height:1.35}
+.big .wb{--is:48px}
+.sm .wb{--is:22px;padding:6px 10px 7px}
+.win.sm .tb{padding:0 7px 1px}
+.win.sm .tb h2{font-size:.75rem}
+.wb>:last-child{min-width:0}
+.ic{flex:none;width:var(--is);height:var(--is);background:center/contain no-repeat}
+.win.white{background:#f3f3f3}
+.win.dark,.popup{--k:#fff;background:var(--wd);color:#fff}
+.win.dark .tb{background:var(--wd)}
+.win.dark .lk{color:#fff}
+.win.dark .ic,.popup .ic{filter:invert(1)}
+@media (hover:hover){.win.dark .lk:hover{background:#fff;color:var(--wd)}}
+
+/* ===== 装飾画像 ===== */
+.decor{position:absolute;left:calc(var(--x)*1%);top:calc(var(--y)*1%);width:calc(var(--w)*1px);transform:translate(-50%,-50%) rotate(var(--r)) scaleX(var(--f));pointer-events:none}
+.decor img{width:100%;height:auto}
+.decor.back{z-index:3}
+.decor.front{z-index:7}
+
+/* ===== 好きな場所に置けるテキスト：丘より手前、画像・ウィンドウ・キャラクターより奥 ===== */
+.ft{position:absolute;z-index:2;left:calc(var(--x)*1%);top:var(--ty);width:max-content;white-space:pre;font-size:var(--fs);line-height:1.6;text-align:left;transform:rotate(var(--r));pointer-events:none}
+.ft .lk{color:inherit;pointer-events:auto}
+
+/* ===== いちばん奥の泡 ===== */
+.bub{position:fixed;z-index:0;left:0;top:0;image-rendering:pixelated;pointer-events:none}
+
+/* ===== 2. フォルダ ===== */
+.works{padding:40px 14px 0}
+.works .stage{max-width:none}
+.exp{will-change:transform;position:relative;z-index:6;height:var(--eh);display:grid;grid-template:auto auto minmax(0,1fr) auto/min(var(--side),32%) minmax(0,1fr)}
+.tabs{grid-column:1/-1;display:flex;align-items:flex-end;padding:6px 12px 0 8px;border-bottom:var(--u) solid var(--k);background:var(--w2)}
+.tabs>.btns{align-self:center;padding-bottom:6px}
+.tab{display:flex;align-items:center;gap:10px;min-width:220px;min-height:40px;padding:4px 12px 6px;border:var(--u) solid var(--k);border-bottom:0;background:var(--w1);position:relative;margin-bottom:calc(var(--u)*-1);padding-bottom:8px;clip-path:polygon(0 var(--u),var(--u) var(--u),var(--u) 0,calc(100% - var(--u)) 0,calc(100% - var(--u)) var(--u),100% var(--u),100% 100%,0 100%)}
+.tab .xb{margin-left:auto}
+.tab h2{line-height:1.4}
+.addr{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:8px 14px 9px;border-bottom:var(--u) solid var(--k)}
+.addr button{display:flex;padding:4px}
+.addr button:disabled{color:#8e8e8e;cursor:default}
+.crumb{flex:1;min-width:0;display:flex;align-items:center;gap:10px;border:var(--u) solid var(--k);padding:3px 10px;line-height:1.4}
+.qa{padding:10px;border-right:var(--u) solid var(--k);overflow-y:auto}
+.qa button{display:flex;align-items:center;gap:14px;width:100%;padding:9px 12px}
+.qa button[aria-current]{background:var(--sel);color:#fff}
+.panes{min-width:0;min-height:0}
+.pane{height:100%;overflow-y:scroll;padding:14px}
+.files{display:grid}
+.file{position:relative;color:#000;text-decoration:none;cursor:default;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:default;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.icons .files{grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:8px 6px;align-items:start}
+.icons .file{padding:9px 9px 11px}
+/* 画像の形がちがっても、枠いっぱいに拡大して16:9にそろえる */
+.th{display:block;position:relative;aspect-ratio:16/9;margin-bottom:8px;overflow:hidden}
+.th img{width:100%;height:100%;object-fit:cover}
+.noimg{position:absolute;left:0;bottom:0;--d:5px}
+.nm{display:block;line-height:1.4}
+/* 1回押すと出る「開く」の矢印。題名の最後の行に、矢印のぶんの空きをいつも取っておく（押しても文字が動かない） */
+.nm::after{content:"";display:inline-block;width:1.7em}
+.ga{display:none;position:absolute;right:9px;bottom:13px;--d:2px}
+.file.sel .ga{display:block}
+.ga .g{display:block}
+.details .nm::after{content:none}
+.details .ga{right:10px;bottom:auto;top:calc(50% - 8px)}
+.empty{padding:8px}
+.pane.details{padding:0 14px 14px}
+.dh,.details .file{display:grid;grid-template-columns:minmax(0,1fr) 8rem 12rem;column-gap:16px}
+.dh{position:sticky;top:0;z-index:1;padding:10px 8px;border-bottom:var(--u) solid var(--k);background:var(--w1)}
+.details .files{padding-top:6px}
+.details .file{padding:4px 8px;align-items:center}
+.c-n{display:flex;gap:12px;align-items:center;min-width:0}
+/* 一覧の左の絵：登録した画像があればその画像（正方形に切り抜く）、なければファイルの絵 */
+.ti{flex:none;display:grid;place-items:center;min-height:40px}
+.pics .ti{width:40px}
+.ti img{width:40px;height:40px;object-fit:cover}
+.c-d,.c-k{line-height:1.4}
+.file.sel{background:var(--sel);color:#fff}
+.file.sel .g{--gf:var(--sel)}
+@media (hover:hover){
+.file:not(.sel):hover,.qa button:not([aria-current]):hover,.addr button:not(:disabled):hover{background:var(--w2)}
+}
+/* 状態欄：何も選んでいない時も選んだ時も同じ高さ */
+.status{grid-column:1/-1;display:flex;align-items:center;gap:20px;height:46px;padding:0 8px 0 14px;border-top:var(--u) solid var(--k);background:var(--w2)}
+.st-s{flex:1;min-width:0;max-height:100%;overflow-y:auto;line-height:1.35}
+.open{flex:none;margin-left:auto;position:relative;text-decoration:none;line-height:1.4;padding:2px 18px 3px}
+@media (hover:hover){.open:hover{background:var(--sel);color:#fff}}
+
+/* ===== 3. 最下部 ===== */
+.foot{position:relative;margin-top:var(--gap);width:100%;aspect-ratio:var(--ar)}
+/* 広い画面では丘が大きくなり、そのぶんページの下が伸びる。上に載るものは、丘の上端から --a0（基準の幅での丘の高さ）までを基準に置くので動かない */
+.foot .stage,.fts{position:absolute;left:0;right:0;top:0;height:calc(var(--a0)*1px);pointer-events:none}
+.land{pointer-events:none;container-type:inline-size;position:absolute;z-index:1;inset:0;overflow:hidden}
+.land img{position:absolute;left:0;width:100%;height:auto;bottom:calc(-1*var(--cut)*100cqw)}
+/* バーは、キャラクター・コラム・設定資料より手前 */
+.land.over{z-index:6}
+/* 「応答なし」のように白くかすませる膜。丘と青い背景の間に敷く。--fw がグラデーションの幅 */
+.film{--fw:var(--pfw);position:absolute;z-index:0;left:0;right:0;bottom:50%;top:calc(var(--fh2)*-1);background:linear-gradient(rgb(255 255 255/0),#fff var(--fw));opacity:var(--fa);pointer-events:none;overflow:hidden}
+.film.top{background:linear-gradient(#fff,rgb(255 255 255/0) var(--fw))}
+.film.noise{background:none}
+.film.noise:not(.top){background:linear-gradient(transparent var(--fw),#fff 0)}
+.film canvas{position:absolute;left:0;top:0;image-rendering:pixelated}
+
+/* ===== 最下部のコラムのウィンドウ ===== */
+.cw{position:absolute;z-index:5;will-change:transform;left:calc((100% - var(--w)*1px)*var(--x)/100);bottom:calc(100% - var(--a0)*1px + var(--y)*1px);width:calc(var(--w)*1px);height:calc(var(--h)*1px);max-width:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.cw .tb{padding:1px 8px 2px 9px}
+.cw .tb h2{font-size:.875rem;line-height:1.3}
+.cw .xb{--d:var(--d2)}
+.cws{overflow-y:auto}
+.cws a{display:block;padding:7px 11px 8px;text-decoration:none;line-height:1.4}
+.cws li+li a{border-top:1px solid var(--w2)}
+.cd{display:block;font-size:.75rem;line-height:1.4}
+.cws b,.ci b{display:block}
+.cwa{border-top:var(--u) solid var(--k);background:var(--w2);padding:3px 11px 4px;line-height:1.4;text-decoration:none;text-align:right}
+.cwa .g-arrow{--d:max(1px,.07em);margin-left:.35em}
+@media (hover:hover){.cws a:hover,.cwa:hover{background:var(--sel);color:#fff}}
+
+/* ===== 最下部の設定資料のウィンドウ：手前の1枚が場所と大きさを決め、残りは --n 枚ぶんずつずれて奥に並ぶ ===== */
+.sw{position:absolute;z-index:5;will-change:transform;--dx:var(--pdx);--dy:var(--pdy);left:calc((100% - var(--w)*1px)*var(--x)/100);bottom:calc(100% - var(--a0)*1px + var(--y)*1px);width:calc(var(--w)*1px)}
+.sw .win{left:calc(var(--dx)*var(--n));top:calc(var(--dy)*var(--n));width:100%;max-width:none;transform:none}
+.sw .win:last-child{position:relative}
+.sw .no-p{display:none}
+
+/* ===== 右下のポップアップ ===== */
+.popup{position:fixed;z-index:20;right:20px;bottom:20px;display:flex;align-items:center;gap:14px;padding:9px 18px 10px 12px;text-decoration:none;line-height:1.4;--is:32px}
+.popup b,.popup small{display:block;font-size:1rem}
+.popup small{color:#e8e8e8}
+@media (hover:hover){.popup:hover b{text-decoration:underline;text-underline-offset:.2em}}
+
+/* ===== ガイドライン／コンタクト：ウィンドウだけを画面いっぱいに出す ===== */
+html.p-docs{overflow:hidden;scrollbar-gutter:auto;background:var(--w1)}
+.note{height:100vh;height:100dvh;display:grid;grid-template-rows:auto auto minmax(0,1fr);background:var(--w1)}
+.note .tabs{padding-right:16px}
+/* UI（上の帯・一覧・題名・日付・ボタン）は、見出しや本文とは別の書体・大きさ・字間 */
+.note .tabs,.menu,.cl,.sv{font-family:var(--fcb);font-size:var(--cs)}
+.note .tabs *,.menu *,.cl *,.sv{letter-spacing:var(--cls)}
+.cl b,.txt .at{font-family:var(--fch);font-weight:700;letter-spacing:var(--clsh)}
+.note .tab.on,.note .tab.on h2{font-family:var(--fch);font-weight:700}
+.note .tab.on *{letter-spacing:var(--clsh)}
+.note .tab h2{font-size:inherit}
+.note .tab{background:none;border-color:transparent;min-width:0;padding-right:20px}
+.note .tab.on{background:var(--w1);border-color:var(--k)}
+.note .btns{padding:8px 4px 12px}
+.note .btns a{display:flex;padding:8px;margin:-8px;color:inherit}
+.menu{display:flex;flex-wrap:wrap;gap:4px 28px;padding:8px 18px 9px;border-bottom:var(--u) solid var(--k)}
+.menu a{margin-left:auto;color:var(--sel);text-underline-offset:.25em}
+.txt{padding:28px 36px 48px;line-height:1.85;overflow-y:scroll;overscroll-behavior:contain}
+/* 文章は読みやすい幅まで。区切り線だけは、左右の余白が同じになるよう端まで引く */
+.txt>div>:not(hr){max-width:66rem}
+/* コラムは、文章も区切り線と同じ所まで */
+.p-column .txt>div>*{max-width:none}
+.txt .b{height:1.85em}
+.txt h2{font-size:var(--h1);line-height:1.6}
+.txt h3{font-size:var(--h2);line-height:1.7}
+.txt h2:not(.at)::before{content:"■ "}
+.txt h3::before{content:"□ "}
+.fs{font-size:calc(var(--fz)/var(--bn)*1rem);line-height:1.5}
+.txt hr{border:0;border-top:1px solid var(--k);margin:16px 0}
+.txt .hang{display:flex}
+.txt .hang>:first-child{flex:none;min-width:1.7em}
+.txt .hang>:last-child{min-width:0}
+
+.txt figure{margin:14px 0;width:calc(min(100%,66rem)*var(--iw))}
+.txt figure img{width:100%;height:auto}
+.txt .yt{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000;color:#fff}
+.txt div.yt{display:grid;place-items:center}
+.txt figcaption{font-size:.8125rem;line-height:1.6;margin-top:4px}
+
+.txt table{table-layout:fixed;border-collapse:collapse;width:var(--tw);margin:14px 0;line-height:1.6}
+.txt th,.txt td{border:1px solid var(--k);padding:6px 10px 7px;text-align:left;vertical-align:top}
+.txt th{background:var(--w2)}
+.txt td figure{margin:3px 0}
+
+/* ===== コラム・設定資料：左に記事の一覧、右に本文 ===== */
+.cb{display:grid;grid-template-columns:min(320px,34%) minmax(0,1fr);min-height:0}
+.cl{border-right:var(--u) solid var(--k);overflow-y:auto;padding:10px}
+.ci{display:block;padding:9px 12px 10px;text-decoration:none;line-height:1.45}
+.ci.on{background:var(--sel);color:#fff}
+@media (hover:hover){.ci:not(.on):hover{background:var(--w2)}}
+.ct{min-width:0;min-height:0}
+.ct .txt{height:100%}
+.txt .at{font-size:var(--at);line-height:1.5}
+.at+.cd{margin:2px 0 1.6em}
+.p-docs .cd{font-family:var(--fcb);font-size:calc(var(--cs)*.75);letter-spacing:var(--cls)}
+/* 設定資料：画像の原本を保存するボタン */
+.ah{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;margin-bottom:1.2em}
+.sv{flex:none;display:inline-block;position:relative;padding:3px 14px 5px;line-height:1.4;text-decoration:none}
+figure .sv{margin-top:8px}
+@media (hover:hover){.sv:hover{background:var(--sel);color:#fff}}
+
+/* ===== スクロールバー（パソコン） ===== */
+@media (hover:hover) and (pointer:fine){
+::-webkit-scrollbar{width:16px;height:16px}
+::-webkit-scrollbar-track{background:var(--w2)}
+::-webkit-scrollbar-thumb{background:var(--wd);border:4px solid var(--w2)}
+::-webkit-scrollbar-thumb:hover{background:#000}
+}

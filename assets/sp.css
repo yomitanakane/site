@@ -1,0 +1,94 @@
+/* スマートフォン・タブレット縦で使う指定。PCのウィンドウをせまくした時には使わない
+   （読み込む条件は render.js の SP_MEDIA。タッチで操作する端末だけ） */
+/* ===== スマートフォン・タブレット縦：PCと同じ組み立てのまま、全体を縮める ===== */
+@media (max-width:900px){
+/* 画面は、どの機種でも幅390として組み立て、できたものを端末の幅に合わせて拡大・縮小する（render.js の viewport）。だから配置は崩れない */
+html{--vh:844px}
+html.p-home body{min-width:0}
+/* 小窓の場所は render.js の autoPlace がPCの配置から決める。スマホで動かしたものだけ、その値になる */
+/* --h0：小窓などの場所の割合を決める高さ / --mhx：フォルダまでの高さ（いちばん下のもの + 余白） */
+.hero{height:calc(var(--mhx)*1px)}
+.hero .stage{height:calc(var(--h0)*1px)}
+.win{left:calc(var(--mx)*1%);top:calc(var(--my)*1%);transform:translateX(calc(var(--mx)*-1%));width:var(--mw,max-content);max-width:var(--mw,46%)}
+.chara{left:calc(var(--mx)*1%);height:var(--mh);top:calc(var(--vh)*var(--mt))}
+.win .tb,.win.sm .tb{padding:0 6px 1px;gap:10px}
+.win .tb h2,.win.sm .tb h2{font-size:max(12px,.75rem);line-height:1.25}
+.win .wb,.win.big .wb{--is:16px;font-size:var(--mfs,max(12px,var(--fs)*.6));padding:6px 7px 8px;gap:6px}
+.win.big .wb{--is:24px}
+.win.sm .wb{--is:14px;font-size:var(--mfs,11px);padding:4px 6px 5px}
+.hero .decor{left:calc(var(--mx)*1%);top:calc(var(--my)*1%);width:calc(var(--mw)*1px);transform:translate(-50%,-50%) rotate(var(--mr)) scaleX(var(--mf))}
+.hero .ft{left:calc(var(--mx)*1%);top:var(--mty);font-size:var(--mfs);line-height:1.4;transform:rotate(var(--mr))}
+.hero .decor.m-back{z-index:3}
+.hero .decor.m-front{z-index:7}
+.hero .hide-m{display:none}
+}
+@media (max-width:760px){
+html.p-home{font-size:max(12px,var(--base)*.75)}
+.decor{left:calc(var(--mx)*1%);top:calc(var(--my)*1%);width:calc(var(--mw)*1px);transform:translate(-50%,-50%) rotate(var(--mr)) scaleX(var(--mf))}
+.decor.m-back{z-index:3}
+.decor.m-front{z-index:7}
+.hide-m{display:none}
+.foot .stage,.fts{height:100%}
+.foot{margin-top:var(--mgap);aspect-ratio:var(--mar)}
+.land img{bottom:calc(-1*var(--mcut)*100cqw)}
+.film{--fw:var(--mfw);top:calc(var(--mfh)*-1)}
+.works{padding:0 5px}
+.exp{--d:1px;height:var(--meh);grid-template-columns:var(--mside) minmax(0,1fr)}
+.exp .fi{width:18px;height:13px}
+.fl{width:20px;height:28px}
+.ti{min-height:28px}
+.pics .ti{width:28px}
+.ti img{width:28px;height:28px}
+.ga{right:4px;bottom:8px;--d:1.5px}
+.details .ga{right:5px;top:calc(50% - 6px)}
+.exp .tabs{padding:4px 8px 0 5px}
+.exp .tab{min-width:120px;min-height:0;padding:3px 8px 6px;gap:6px}
+.exp .btns{gap:12px;padding-bottom:4px}
+.addr{gap:6px;padding:5px 6px 6px}
+.crumb{gap:6px;padding:2px 6px}
+.qa{padding:4px}
+.qa button{gap:6px;padding:9px 5px}
+.pane{padding:4px}
+.icons .files{grid-template-columns:repeat(var(--mcols),minmax(0,1fr));gap:2px}
+.icons .file{padding:4px 4px 7px}
+.th{margin-bottom:4px}
+.noimg{--d:3px}
+.pane.details{padding:0 4px 4px}
+/* 一覧は名前だけにして、右端まで使う */
+.dh,.details .file{grid-template-columns:minmax(0,1fr);padding:7px 3px}
+.dh>:not(:first-child),.c-d,.c-k{display:none}
+.details .nm{padding-right:14px}
+.cw{left:calc((100% - var(--mw)*1px)*var(--mx)/100);bottom:calc(var(--my)*1px);width:calc(var(--mw)*1px);height:calc(var(--mh)*1px)}
+.cw .tb{padding:0 6px 1px}
+.cw .tb h2{font-size:max(12px,.75rem);line-height:1.25}
+.sw{--dx:var(--mdx);--dy:var(--mdy);left:calc((100% - var(--mw)*1px)*var(--mx)/100);bottom:calc(var(--my)*1px);width:calc(var(--mw)*1px)}
+.sw .no-p{display:block}
+.sw .no-m{display:none}
+.cws a{padding:5px 7px 6px}
+.cwa{padding:2px 7px 3px}
+.c-n{gap:6px}
+.status{height:42px;gap:8px;padding:0 5px 0 8px}
+.open{padding:3px 10px 4px}
+.ft{left:calc(var(--mx)*1%);top:var(--mty);font-size:var(--mfs);line-height:1.4;transform:rotate(var(--mr))}
+.popup{right:6px;bottom:6px;gap:8px;padding:5px 10px 6px 7px;--is:16px}
+.popup small{display:none}
+html.p-docs{font-size:max(13px,var(--base)*.875)}
+.note .tabs{padding:5px 8px 0 4px}
+.note .tab{padding:3px 7px 6px 5px;gap:6px}
+.note .tab .g{--d:1px}
+.note .btns .g-bar,.note .btns .g-box{display:none}
+.note .tabs,.menu{font-size:max(12px,var(--cs)*.75)}
+.cl,.sv{font-size:max(12px,var(--cs)*.875)}
+.menu{gap:2px 14px;padding:6px 12px 7px}
+.txt table{width:100%}
+.txt th,.txt td{padding:4px 6px 5px}
+.txt{padding:16px 14px 36px;line-height:1.75}
+/* 本文を読む幅がなくなるので、スマホでは一覧を上、本文を下に置く */
+.cb{grid-template-columns:minmax(0,1fr);grid-template-rows:fit-content(30%) minmax(0,1fr)}
+.cl{border-right:0;border-bottom:var(--u) solid var(--k);padding:4px;max-height:30vh}
+.ci{padding:6px 9px 7px}
+}
+/* スマートフォン（縦・横）：記事の画像と動画は、決めた大きさにかかわらず横いっぱい */
+@media (max-width:760px),(max-height:500px){
+.txt figure{width:100%}
+}

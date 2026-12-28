@@ -1,753 +1,214 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" class="p-home">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>読谷あかね</title>
-  <meta name="description" content="読谷あかねのHPサイト">
-  <meta name="theme-color" content="#c9a0d4">
-  <!-- OGP -->
-  <meta property="og:title" content="読谷あかね">
-  <meta property="og:description" content="読谷あかねのHPサイト">
-  <meta property="og:image" content="https://yomitanakane.com/images/Icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://yomitanakane.com">
-  <meta property="og:site_name" content="読谷あかね">
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="読谷あかね">
-  <meta name="twitter:description" content="読谷あかねのHPサイト">
-  <meta name="twitter:image" content="https://yomitanakane.com/images/Icon.png">
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/Icon.png">
-  <link rel="apple-touch-icon" href="images/Icon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(h){var m=document.querySelector('meta[name=viewport]'),s=screen;function f(){if(!matchMedia('(hover:none),(pointer:coarse)').matches)return;var o=(s.orientation||{}).type,l=o?/^l/.test(o):Math.abs(window.orientation)===90,w=Math[l?'max':'min'](s.width,s.height),v=h?w<=900?390:1440:w<=500?390:0;window.SPS=v?w/v:1;m.content=v?'width='+v:'width=device-width,initial-scale=1'}f();addEventListener('orientationchange',function(){f();setTimeout(f,300)})})(1)</script>
+<title>読谷あかね</title>
+<meta name="description" content="読谷あかねのHPサイト">
+<meta name="theme-color" content="#071fff">
+<meta property="og:title" content="読谷あかね">
+<meta property="og:description" content="読谷あかねのHPサイト">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yomitanakane.com/">
+<meta property="og:site_name" content="読谷あかね">
+<meta property="og:image" content="https://yomitanakane.com/assets/img/Icon-8ae4463e.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/img/Icon-8ae4463e.png">
+<link rel="apple-touch-icon" href="assets/img/Icon-8ae4463e.png">
+<link rel="preload" href="assets/site.js?v=437e1b74" as="script">
+<link rel="preload" href="assets/fonts/sh-0186a51e26.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/sb-dbe7a5fd87.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=437e1b74">
+<link rel="stylesheet" id="sp" href="assets/sp.css?v=437e1b74" media="(hover:none),(pointer:coarse)">
+<script>document.documentElement.classList.add("boot")</script>
+<style id="theme">@font-face{font-family:"SH";src:url("assets/fonts/sh-0186a51e26.woff2") format("woff2");font-weight:1 999;font-display:swap}
+@font-face{font-family:"SB";src:url("assets/fonts/sb-dbe7a5fd87.woff2") format("woff2");font-weight:1 999;font-display:swap}
+@font-face{font-family:"SBF";src:url("assets/fonts/sbf-ec9a0f4776.woff2") format("woff2");font-weight:1 999;font-display:swap}
+@font-face{font-family:"X0";src:url("assets/fonts/x0-39e06d851d.woff2") format("woff2");font-weight:1 999;font-display:swap}
+@font-face{font-family:"X1";src:url("assets/fonts/x1-c14241b2ec.woff2") format("woff2");font-weight:1 999;font-display:swap}
+.fl{background-image:url("assets/img/File_Image-25ad381f.webp")}
+.fi{background-image:url("assets/img/icon-folder-9c44773a.webp")}
+:root{--bg:#071fff;--sel:#071fff;--w1:#e8e8e8;--w2:#c5c5c5;--wd:#292929;--base:16px;--ls:0.0625em;--lsh:0.0625em;--dot:3px}
+@media (prefers-reduced-motion:no-preference){@keyframes bw{0%{margin-top:calc(var(--u)*0)}17%{margin-top:calc(var(--u)*-1)}33.5%{margin-top:calc(var(--u)*-2)}67%{margin-top:calc(var(--u)*-1)}83.5%{margin-top:calc(var(--u)*0)}}html:not(.still) .wins .win{animation:bw 4s step-end calc(var(--i)*-4s) infinite}@keyframes bc{from{translate:0 0}to{translate:0 -18px}}html:not(.still) :is(.chara,.decor.bob){animation:bc 3s ease-in-out calc(var(--p,0)*-6s) infinite alternate}}
+.ic0{background-image:url("assets/img/icon-question-128f5c5e.webp")}.ic1{background-image:url("assets/img/icon-error-64c116ea.webp")}.ic2{background-image:url("assets/img/icon-warning-520336bf.webp")}.ic3{background-image:url("assets/img/icon-info-dba3c04b.webp")}.ic-pop{background-image:url("assets/img/icon-info-dba3c04b.webp")}</style>
+
 </head>
 <body>
-
-  <nav>
-    <div class="nav-inner">
-      <a class="nav-left" href="https://www.youtube.com/@yomitanakane" target="_blank" rel="noopener" style="text-decoration:none; display:flex; align-items:center; gap:var(--nav-gap);">
-        <div class="nav-icon">
-          <img src="images/Icon.png" alt="アイコン"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
-          <svg class="nav-icon-placeholder" style="display:none" viewBox="0 0 24 24" fill="none" stroke="#bbb" stroke-width="1.5">
-            <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
-          </svg>
-        </div>
-        <span class="site-name">読谷あかね</span>
-      </a>
-      <div class="nav-links">
-        <button class="nav-link active" data-page="works">WORKS</button>
-        <button class="nav-link" data-page="guideline">GUIDELINE</button>
-        <button class="nav-link" data-page="contact">CONTACT</button>
-      </div>
-    </div>
-  </nav>
-
-  <div class="page active" id="page-works">
-    <main>
-      <div class="works-label">WORKS</div>
-      <div class="filter-bar" id="filterBar">
-        <button class="filter-btn active" data-filter="all">すべて</button>
-        <button class="filter-btn" data-filter="楽曲">楽曲</button>
-        <button class="filter-btn" data-filter="映像">映像</button>
-        <button class="filter-btn" data-filter="サイト">サイト</button>
-        <button class="filter-btn" data-filter="出演">出演</button>
-        <button class="filter-btn" data-filter="イラスト">イラスト</button>
-        <button class="filter-btn" data-filter="その他">その他</button>
-      </div>
-      <div class="works-grid" id="worksGrid"></div>
-      <div class="pagination" id="pagination">
-        <button class="page-btn" id="prevBtn">← 前のページ</button>
-        <span class="page-info" id="pageInfo"></span>
-        <button class="page-btn" id="nextBtn">次のページ →</button>
-      </div>
-    </main>
-  </div>
-
-  <div class="page" id="page-guideline">
-    <div class="static-page" id="guideline-content">
-      <h2>GUIDELINE</h2>
-    </div>
-  </div>
-
-  <div class="page" id="page-contact">
-    <div class="static-page" id="contact-content">
-      <h2>CONTACT</h2>
-    </div>
-  </div>
-
-  <div class="detail-panel" id="detailPanel"></div>
-
-  <div class="mascot-wrap" id="mascot-random">
-    <button class="mascot-toggle-btn" id="random-toggle-btn" aria-label="表示切替">▼ 隠す</button>
-    <div class="mascot-body" id="random-body">
-      <div class="mascot-img-container" id="random-img-container">
-        <img src="Design/Random.png" alt="ランダム" id="random-mascot-img" draggable="false">
-      </div>
-    </div>
-  </div>
-
-  <div class="mascot-wrap" id="mascot-funarc" style="display:none;">
-    <button class="mascot-toggle-btn" id="funarc-toggle-btn" aria-label="表示切替">▼ 隠す</button>
-    <div class="mascot-body" id="funarc-body">
-      <div class="mascot-img-container" id="funarc-img-container">
-        <img src="Design/FunArc.png" alt="ふぬあーく" id="funarc-mascot-img" draggable="false">
-      </div>
-    </div>
-  </div>
-
-  <div class="mascot-wrap" id="mascot-yomitan" style="display:none;">
-    <button class="mascot-toggle-btn" id="yomitan-toggle-btn" aria-label="表示切替">▼ 隠す</button>
-    <div class="mascot-body" id="yomitan-body">
-      <div class="mascot-img-container" id="yomitan-img-container">
-        <img src="Design/YomitanN.png" alt="読谷N" id="yomitan-mascot-img" draggable="false" style="cursor:default; pointer-events:none;">
-      </div>
-    </div>
-  </div>
-
-  <div id="random-modal" role="dialog" aria-modal="true">
-    <div id="random-backdrop"></div>
-    <div id="random-card-wrap">
-      <div id="random-card">
-        <div id="random-card-inner">
-          <div id="random-card-thumb">
-            <a id="random-open-badge" href="#" target="_blank" rel="noopener">作品を開く ↗</a>
-          </div>
-          <div id="random-card-info">
-            <div id="random-card-title"></div>
-            <div id="random-card-meta">
-              <span id="random-card-tag"></span>
-              <span id="random-card-year" style="font-size:11px;color:#999;"></span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <button id="random-close-btn">元の画面に戻る</button>
-    </div>
-  </div>
-
-<script src="URLs.js"></script>
-<script src="Log.js"></script>
-<script src="contact-data.js"></script>
-<script src="guideline-data.js"></script>
-<script src="content.js"></script>
-<script src="works.js"></script>
-<script>
-/* ---- カード生成 ---- */
-function escHtml2(s) {
-  return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-}
-function buildCard(w, idx, pos) {
-  const href = w.ytId ? `https://www.youtube.com/watch?v=${w.ytId}` : (w.url || "#");
-  let thumbHTML = '';
-  if (w.img) {
-    thumbHTML = `<img class="thumb-img" src="${escHtml2(w.img)}" alt="${escHtml2(w.title)}" data-src="${escHtml2(w.img)}" loading="lazy" decoding="async" onload="this.classList.add('loaded')" onerror="retryImg(this)">`;
-  } else if (w.ytId) {
-    const ytThumb = `https://img.youtube.com/vi/${w.ytId}/mqdefault.jpg`;
-    thumbHTML = `<img class="thumb-img" src="${ytThumb}" alt="${escHtml2(w.title)}" data-src="${ytThumb}" loading="lazy" decoding="async" onload="this.classList.add('loaded')" onerror="retryImg(this)">`;
-  } else {
-    thumbHTML = `<div class="thumb-placeholder ${w.color || 'c1'}">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5,3 19,12 5,21"/></svg></div>`;
-  }
-  const hasDetail = w.detail && (w.detail.detail || w.detail.credit);
-  let detailBoxHTML = '';
-  if (hasDetail) {
-    const d = w.detail;
-    let inner = '';
-    if (d.detail) inner += `<div class="cdl">DETAIL</div><div class="cdt">${escHtml2(d.detail)}</div>`;
-    if (d.credit) inner += `<div class="cdl">CREDIT</div><div class="cdt">${escHtml2(d.credit)}</div>`;
-    detailBoxHTML = `<div class="card-detail-box">${inner}</div>`;
-  }
-  const delay = Math.min(pos || 0, 19) * 20;
-  return `
-    <a class="work-card" href="${escHtml2(href)}" target="_blank" rel="noopener"
-       style="animation-delay:${delay}ms"
-       data-tag="${escHtml2(w.tag)}" data-idx="${idx}" ${hasDetail ? 'data-has-detail="1"' : ''}>
-      <div class="thumb-wrap">${thumbHTML}</div>
-      <div class="work-info">
-        <div class="work-bottom">
-          <span class="work-tag" data-tag="${escHtml2(w.tag)}">${escHtml2(w.tag)}</span>
-          <span class="work-year">${escHtml2(w.year)}</span>
-        </div>
-        <div class="work-title">${escHtml2(w.title)}</div>
-      </div>${detailBoxHTML}
-    </a>`;
-}
-
-/* ---- 画像読み込みリトライ処理 ---- */
-const IMG_MAX_RETRY = 5;
-const IMG_RETRY_BASE_MS = 600;
-function retryImg(img) {
-  const retries = parseInt(img.dataset.retries || '0', 10);
-  if (retries < IMG_MAX_RETRY) {
-    img.dataset.retries = retries + 1;
-    const delay = IMG_RETRY_BASE_MS * Math.pow(1.6, retries);
-    setTimeout(() => {
-      const src = img.dataset.src || img.src.split('?')[0];
-      img.src = src + '?r=' + retries;
-    }, delay);
-  } else {
-    // リトライ上限到達 → プレースホルダーSVGに差し替え（壊れたアイコンを非表示）
-    img.onerror = null;
-    img.style.display = 'none';
-    const placeholder = document.createElement('div');
-    placeholder.className = 'thumb-placeholder c1';
-    placeholder.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5,3 19,12 5,21"/></svg>';
-    if (img.parentNode) img.parentNode.appendChild(placeholder);
-  }
-}
-
-const PAGE_SIZE = 60;
-let currentFilter = 'all';
-let currentPage = 1;
-
-function getFiltered() {
-  return currentFilter === 'all'
-    ? WORKS.map((w, i) => ({ w, i }))
-    : WORKS.map((w, i) => ({ w, i })).filter(x => x.w.tag === currentFilter);
-}
-
-function render() {
-  const filtered = getFiltered();
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  if (currentPage > totalPages) currentPage = totalPages;
-
-  const start = (currentPage - 1) * PAGE_SIZE;
-  const pageItems = filtered.slice(start, start + PAGE_SIZE);
-
-  const grid = document.getElementById('worksGrid');
-  grid.innerHTML = pageItems.map(({ w, i }, pos) => buildCard(w, i, pos)).join('');
-
-  // DOMに追加後、画像ロードを能動的に試みる（エラー時はretryImgが自動リトライ）
-  grid.querySelectorAll('img.thumb-img').forEach(img => {
-    if (img.complete && img.naturalWidth === 0) {
-      retryImg(img);
-    } else if (img.complete && img.naturalWidth > 0) {
-      img.classList.add('loaded');
-    }
-  });
-
-  const pagination = document.getElementById('pagination');
-  const prevBtn = document.getElementById('prevBtn');
-  const nextBtn = document.getElementById('nextBtn');
-  const pageInfo = document.getElementById('pageInfo');
-
-  if (totalPages <= 1) {
-    pagination.classList.remove('visible');
-  } else {
-    pagination.classList.add('visible');
-    prevBtn.disabled = currentPage === 1;
-    nextBtn.disabled = currentPage === totalPages;
-    pageInfo.textContent = `${currentPage} / ${totalPages} ページ`;
-  }
-}
-
-document.getElementById('prevBtn').addEventListener('click', () => {
-  if (currentPage > 1) {
-    currentPage--;
-    render();
-    hideDetail();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-});
-
-document.getElementById('nextBtn').addEventListener('click', () => {
-  const totalPages = Math.ceil(getFiltered().length / PAGE_SIZE);
-  if (currentPage < totalPages) {
-    currentPage++;
-    render();
-    hideDetail();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-});
-
-document.getElementById('filterBar').addEventListener('click', e => {
-  const btn = e.target.closest('.filter-btn');
-  if (!btn) return;
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  currentFilter = btn.dataset.filter;
-  currentPage = 1;
-  render();
-  hideDetail();
-});
-render();
-
-/* ---- 詳細パネル ---- */
-const panel = document.getElementById('detailPanel');
-let hideTimer = null;
-
-function escHtml(s) {
-  return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-}
-
-function showDetail(work, cardEl) {
-  if (!work.detail) return;
-  const d = work.detail;
-  let html = '';
-  if (d.detail) html += `<div class="detail-section-label">Detail</div><div class="detail-text">${escHtml(d.detail)}</div>`;
-  if (d.credit) html += `<div class="detail-section-label">Credit</div><div class="detail-text">${escHtml(d.credit)}</div>`;
-  if (!html) return;
-
-  panel.innerHTML = html;
-  panel.style.left = '-9999px';
-  panel.style.top  = '-9999px';
-  panel.style.opacity = '0';
-  panel.classList.remove('visible');
-
-  const pw = panel.offsetWidth  || 280;
-  const ph = panel.offsetHeight || 120;
-
-  const rect = cardEl.getBoundingClientRect();
-  const vw   = window.innerWidth;
-  const vh   = window.innerHeight;
-
-  let left = rect.left;
-  let top  = rect.bottom + 8;
-
-  if (left + pw > vw - 8) left = vw - pw - 8;
-  if (left < 8) left = 8;
-  if (top + ph > vh - 8) top = rect.top - ph - 8;
-
-  panel.style.left = left + 'px';
-  panel.style.top  = top  + 'px';
-  panel.classList.add('visible');
-}
-
-function hideDetail() {
-  panel.classList.remove('visible');
-  panel.style.left = '-9999px';
-  panel.style.top  = '-9999px';
-}
-
-const grid = document.getElementById('worksGrid');
-grid.addEventListener('mouseover', e => {
-  const card = e.target.closest('[data-has-detail]');
-  if (!card) return;
-  clearTimeout(hideTimer);
-  showDetail(WORKS[parseInt(card.dataset.idx)], card);
-});
-
-grid.addEventListener('mouseout', e => {
-  const card = e.target.closest('[data-has-detail]');
-  if (!card) return;
-  if (card.contains(e.relatedTarget)) return;
-  hideTimer = setTimeout(hideDetail, 80);
-});
-
-document.addEventListener('scroll', hideDetail, { passive: true });
-
-/* ---- ページ切り替え ---- */
-document.querySelectorAll('.nav-link').forEach(link => {
-  link.addEventListener('click', () => {
-    const target = link.dataset.page;
-    document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
-    link.classList.add('active');
-    document.querySelectorAll('.page').forEach(p => p.classList.remove('active', 'visible'));
-    const nextPage = document.getElementById('page-' + target);
-    nextPage.classList.add('active');
-    requestAnimationFrame(() => requestAnimationFrame(() => nextPage.classList.add('visible')));
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-    hideDetail();
-  });
-});
-
-requestAnimationFrame(() => requestAnimationFrame(() => {
-  document.querySelector('.page.active').classList.add('visible');
-}));
-
-/* ======================================================
-   マスコット：フッター高さ連動吸着
-   ====================================================== */
-function updateMascotBottom() {
-  const footer = document.querySelector('.social-footer');
-  const h = footer ? footer.offsetHeight : 42;
-  ['mascot-random','mascot-funarc','mascot-yomitan'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) el.style.bottom = h + 'px';
-  });
-}
-updateMascotBottom();
-window.addEventListener('resize', updateMascotBottom);
-
-/* ======================================================
-   マスコット：表示・入場制御
-   ====================================================== */
-function showMascotForPage(pageId) {
-  const map = { works: 'mascot-random', guideline: 'mascot-funarc', contact: 'mascot-yomitan' };
-  ['mascot-random','mascot-funarc','mascot-yomitan'].forEach(id => {
-    document.getElementById(id).style.display = 'none';
-  });
-  const targetId = map[pageId];
-  if (!targetId) return;
-
-  const wrap = document.getElementById(targetId);
-  wrap.style.display = 'flex';
-
-  wrap.classList.remove('collapsed');
-  const btn = wrap.querySelector('.mascot-toggle-btn');
-  if (btn) btn.textContent = '▼ 隠す';
-
-  const bodyEl = wrap.querySelector('.mascot-body');
-  bodyEl.classList.remove('anim-in');
-  void bodyEl.offsetWidth; 
-  bodyEl.classList.add('anim-in');
-}
-
-/* ======================================================
-   マスコット：トグル制御（隠す/出す）
-   ====================================================== */
-function setupMascotToggle(wrapId) {
-  const wrap  = document.getElementById(wrapId);
-  const btn   = wrap.querySelector('.mascot-toggle-btn');
-  const body  = wrap.querySelector('.mascot-body');
-
-  btn.addEventListener('click', (e) => {
-    e.stopPropagation();
-    const isCollapsed = wrap.classList.contains('collapsed');
-    if (isCollapsed) {
-      wrap.classList.remove('collapsed');
-      btn.textContent = '▼ 隠す';
-      body.classList.remove('anim-in');
-      void body.offsetWidth;
-      body.classList.add('anim-in');
-    } else {
-      wrap.classList.add('collapsed');
-      btn.textContent = '▲ 出す';
-      body.classList.remove('anim-in'); /* 修正：アニメーション終了状態の固定を解除し、下方向へスライドアウトさせるため */
-    }
-  });
-}
-setupMascotToggle('mascot-random');
-setupMascotToggle('mascot-funarc');
-setupMascotToggle('mascot-yomitan');
-
-document.querySelectorAll('.nav-link').forEach(link => {
-  link.addEventListener('click', () => {
-    showMascotForPage(link.dataset.page);
-  });
-});
-showMascotForPage('works');
-
-/* ======================================================
-   右クリック保存防止
-   ====================================================== */
-document.addEventListener('contextmenu', function(e) {
-  if (e.target.tagName === 'IMG') {
-    e.preventDefault();
-  }
-});
-
-/* ======================================================
-   マスコット共通：アルファ判定 + オーバーレイ方式
-   img の pointer-events は none のまま。
-   実際に描画されている領域（object-fit:contain + object-position:bottom right
-   を考慮した矩形）に position:fixed のオーバーレイ div を重ね、
-   そこでクリックを受け取る。オーバーレイはリサイズ時も追従する。
-   ====================================================== */
-
-/** object-fit:contain + object-position:bottom right の実描画矩形を返す (viewport座標) */
-function getRenderedRect(img) {
-  const rect   = img.getBoundingClientRect();
-  const natW   = img.naturalWidth;
-  const natH   = img.naturalHeight;
-  if (!natW || !natH || !rect.width || !rect.height) return null;
-
-  const boxW = rect.width;
-  const boxH = rect.height;
-  const imgRatio = natW / natH;
-  const boxRatio = boxW / boxH;
-
-  let rendW, rendH;
-  if (imgRatio > boxRatio) {
-    rendW = boxW;
-    rendH = boxW / imgRatio;
-  } else {
-    rendH = boxH;
-    rendW = boxH * imgRatio;
-  }
-
-  // object-position: bottom right → 右下寄せ
-  const left = rect.left + (boxW - rendW);
-  const top  = rect.top  + (boxH - rendH);
-  return { left, top, width: rendW, height: rendH };
-}
-
-/** canvasに画像を焼き込んでアルファ判定コンテキストを返す */
-function buildAlphaCanvas(img) {
-  if (!img || !img.complete || !img.naturalWidth) return null;
-  const c = document.createElement('canvas');
-  c.width  = img.naturalWidth;
-  c.height = img.naturalHeight;
-  const ctx = c.getContext('2d', { willReadFrequently: true });
-  try { ctx.drawImage(img, 0, 0); } catch(e) { return null; }
-  return ctx;
-}
-
-/** クリック座標がキャンバス上で不透明かどうかを返す */
-function isOpaqueAt(alphaCtx, img, rendRect, clientX, clientY) {
-  if (!alphaCtx || !rendRect) return true;
-  const rx = (clientX - rendRect.left)  / rendRect.width  * img.naturalWidth;
-  const ry = (clientY - rendRect.top)   / rendRect.height * img.naturalHeight;
-  if (rx < 0 || ry < 0 || rx >= img.naturalWidth || ry >= img.naturalHeight) return false;
-  try {
-    return alphaCtx.getImageData(Math.floor(rx), Math.floor(ry), 1, 1).data[3] >= 20;
-  } catch(e) { return true; }
-}
-
-/**
- * マスコットのクリックオーバーレイをセットアップする。
- * - img の実描画矩形にぴったり重なる div を body に追加
- * - resize / ページ切替時にオーバーレイ位置を再計算
- * - クリック時はアルファ判定してコールバック呼び出し
- */
-function setupMascotOverlay(imgId, onOpaquClick) {
-  const img = document.getElementById(imgId);
-  if (!img) return;
-
-  let alphaCtx = null;
-
-  const overlay = document.createElement('div');
-  overlay.className = 'mascot-click-overlay';
-  document.body.appendChild(overlay);
-
-  function buildAlpha() {
-    alphaCtx = buildAlphaCanvas(img);
-  }
-
-  function updateOverlay() {
-    // 非表示の場合はオーバーレイも隠す
-    const wrap = img.closest('.mascot-wrap');
-    const body = img.closest('.mascot-body');
-    const isHidden = !wrap
-      || getComputedStyle(wrap).display === 'none'
-      || wrap.classList.contains('collapsed')
-      || (body && getComputedStyle(body).opacity === '0');
-    if (isHidden) {
-      overlay.style.pointerEvents = 'none';
-      overlay.style.display = 'none';
-      return;
-    }
-    const r = getRenderedRect(img);
-    if (!r || r.width < 1) {
-      overlay.style.pointerEvents = 'none';
-      overlay.style.display = 'none';
-      return;
-    }
-    overlay.style.display  = 'block';
-    overlay.style.left     = r.left   + 'px';
-    overlay.style.top      = r.top    + 'px';
-    overlay.style.width    = r.width  + 'px';
-    overlay.style.height   = r.height + 'px';
-    overlay.style.pointerEvents = 'auto';
-  }
-
-  overlay.addEventListener('click', function(e) {
-    e.stopPropagation();
-    // トグルボタンの領域ならオーバーレイ側では何もしない（ボタン自体に任せる）
-    const wrapEl2 = img.closest('.mascot-wrap');
-    const btn = wrapEl2 && wrapEl2.querySelector('.mascot-toggle-btn');
-    if (btn) {
-      const br = btn.getBoundingClientRect();
-      if (e.clientX >= br.left && e.clientX <= br.right &&
-          e.clientY >= br.top  && e.clientY <= br.bottom) {
-        btn.click();
-        return;
-      }
-    }
-    const r = getRenderedRect(img);
-    if (!isOpaqueAt(alphaCtx, img, r, e.clientX, e.clientY)) return;
-    onOpaquClick();
-  });
-
-  img.addEventListener('load', () => { buildAlpha(); updateOverlay(); });
-  if (img.complete && img.naturalWidth) buildAlpha();
-  window.addEventListener('load',   () => { buildAlpha(); updateOverlay(); });
-  window.addEventListener('resize', updateOverlay);
-
-  // ページ切替時にもオーバーレイ位置を更新
-  document.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => setTimeout(updateOverlay, 50));
-  });
-
-  // mascot-body / mascot-wrap のアニメーション・トランジション終了後に更新
-  const bodyEl = img.closest('.mascot-body');
-  const wrapEl = img.closest('.mascot-wrap');
-  if (bodyEl) {
-    bodyEl.addEventListener('transitionend', updateOverlay);
-    bodyEl.addEventListener('animationend',  updateOverlay);
-  }
-  if (wrapEl) {
-    wrapEl.addEventListener('transitionend', updateOverlay);
-    // collapsed クラスや display 変化を即座に検知
-    new MutationObserver(updateOverlay).observe(wrapEl, {
-      attributes: true, attributeFilter: ['class', 'style']
-    });
-  }
-
-  // 初期配置
-  updateOverlay();
-  // レイアウト確定後にも再実行
-  requestAnimationFrame(() => requestAnimationFrame(updateOverlay));
-
-  return { updateOverlay };
-}
-
-/* ======================================================
-   ランダムシャッフルモーダル演出ロジック（YouTube自動取得を廃止、画像固定、1:1サイズ統一）
-   ====================================================== */
-const rModal    = document.getElementById('random-modal');
-const rBackdrop = document.getElementById('random-backdrop');
-const rCard     = document.getElementById('random-card');
-const rThumb    = document.getElementById('random-card-thumb');
-const rTitle    = document.getElementById('random-card-title');
-const rTag      = document.getElementById('random-card-tag');
-const rYear     = document.getElementById('random-card-year');
-const rBadge    = document.getElementById('random-open-badge');
-const rCloseBtn = document.getElementById('random-close-btn');
-
-function closeRandomModal() {
-  rModal.classList.remove('open');
-  rCard.classList.remove('revealed');
-  rCloseBtn.classList.remove('visible');
-}
-if(rBackdrop) rBackdrop.addEventListener('click', closeRandomModal);
-if(rCloseBtn) rCloseBtn.addEventListener('click', closeRandomModal);
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeRandomModal(); });
-
-function openRandomModal() {
-  if (!WORKS || WORKS.length === 0) return;
-  rModal.classList.add('open');
-  rCard.classList.add('revealed');
-  rCloseBtn.classList.remove('visible');
-
-  function pick() { return WORKS[Math.floor(Math.random() * WORKS.length)]; }
-
-  const FAST_COUNT = 12;   
-  const FAST_MS    = 45;   
-  const SLOW_DELAYS = [80, 130, 220]; 
-  let count = 0;
-
-  function fastPhase() {
-    const w = pick();
-    updateCardContent(w);
-    count++;
-    if (count < FAST_COUNT) {
-      setTimeout(fastPhase, FAST_MS);
-    } else {
-      slowPhase(0);
-    }
-  }
-
-  function slowPhase(i) {
-    const w = pick();
-    updateCardContent(w);
-    if (i >= SLOW_DELAYS.length - 1) {
-      setTimeout(() => finalizeRandom(w), SLOW_DELAYS[i]);
-    } else {
-      setTimeout(() => slowPhase(i + 1), SLOW_DELAYS[i]);
-    }
-  }
-
-  fastPhase();
-}
-
-/* 演出中（シャッフル時）と確定時で共通の表示関数を使用し、YouTubeサムネイルへのすり替えを完全抑止 */
-function updateCardContent(work) {
-  const badge = document.getElementById('random-open-badge');
-  // バッジ(作品を開くリンク)以外の古い画像等を一旦全削除
-  Array.from(rThumb.children).forEach(ch => { if (ch !== badge) ch.remove(); });
-
-  /* 修正：画像自体をクリックしても飛べるようリンクURLを定義し、各要素をaタグで包む */
-  const href = work.ytId ? `https://www.youtube.com/watch?v=${work.ytId}` : (work.url || '#');
-
-  // YouTubeサムネイルの自動取得はせず、work.img(works.jsに定義されたオリジナル画像)を1:1で最優先表示
-  if (work.img) {
-    const aLink = document.createElement('a');
-    aLink.href = href;
-    aLink.target = "_blank";
-    aLink.rel = "noopener";
-    aLink.style.display = "block";
-    aLink.style.width = "100%";
-    aLink.style.height = "100%";
-
-    const img = document.createElement('img');
-    img.src = work.img;
-    img.alt = work.title;
-    
-    aLink.appendChild(img);
-    rThumb.appendChild(aLink);
-  } else {
-    // 画像が無い場合のフォールバック（音符マーク）も1:1の大きさ・比率を維持
-    const aLink = document.createElement('a');
-    aLink.href = href;
-    aLink.target = "_blank";
-    aLink.rel = "noopener";
-    aLink.style.display = "block";
-    aLink.style.width = "100%";
-    aLink.style.height = "100%";
-
-    const div = document.createElement('div');
-    div.className = 'shuffle-placeholder-box';
-    div.style.cssText = 'background:#ede9f2;display:flex;align-items:center;justify-content:center;font-size:32px;';
-    div.textContent = '♪';
-    
-    aLink.appendChild(div);
-    rThumb.appendChild(aLink);
-  }
-
-  rTitle.textContent = work.title;
-  rYear.textContent  = work.year;
-
-  const tagColors = {
-    '映像':    ['var(--tag-music-bg)',  'var(--tag-music-fg)'],
-    '出演':    ['var(--tag-appear-bg)', 'var(--tag-appear-fg)'],
-    'イラスト':['var(--tag-illust-bg)', 'var(--tag-illust-fg)'],
-    'サイト':  ['var(--tag-site-bg)',   'var(--tag-site-fg)'],
-    'その他':  ['var(--tag-other-bg)',  'var(--tag-other-fg)'],
-  };
-  const [bg, fg] = tagColors[work.tag] || ['var(--tag-bg)', 'var(--tag-fg)'];
-  rTag.textContent = work.tag;
-  rTag.style.background = bg;
-  rTag.style.color = fg;
-}
-
-function finalizeRandom(work) {
-  // 最後に確定した作品のデータをセット
-  updateCardContent(work);
-
-  // 作品を開くボタンのジャンプ先を設定
-  const href = work.ytId ? `https://www.youtube.com/watch?v=${work.ytId}` : (work.url || '#');
-  const badge = document.getElementById('random-open-badge');
-  if(badge) badge.href = href;
-
-  // ランダムが確定してから「元の画面に戻る」ボタンを表示
-  rCloseBtn.classList.add('visible');
-}
-
-/* ======================================================
-   Random マスコット：クリック → ランダムモーダル
-   FunArc マスコット：クリック → ブログへ遷移
-   (openRandomModal 定義後に呼ぶ)
-   ====================================================== */
-setupMascotOverlay('random-mascot-img', () => openRandomModal());
-setupMascotOverlay('funarc-mascot-img', () => {
-  window.open('https://yomitanakane.hatenablog.com/entry/about_FUN_ARC', '_blank', 'noopener');
-});
-</script>
-
-  <footer class="social-footer">
-    <a class="social-link" href="https://www.youtube.com/@yomitanakane" target="_blank" rel="noopener">YouTube<span class="sns-tooltip">YouTubeチャンネル</span></a>
-    <a class="social-link" href="https://www.nicovideo.jp/user/118174928" target="_blank" rel="noopener">Niconico<span class="sns-tooltip">ニコニコ動画</span></a>
-    <a class="social-link" href="https://yomitan-akane.booth.pm/" target="_blank" rel="noopener">BOOTH<span class="sns-tooltip">アルバム等のショップ</span></a>
-    <a class="social-link" href="https://x.com/yomitanakane" target="_blank" rel="noopener">X<span class="sns-tooltip">X(Twitter)</span></a>
-    <a class="social-link" href="https://ctctyo.com/collections/ctcrecored-popup" target="_blank" rel="noopener">CTC RECORDS<span class="sns-tooltip">公式グッズ</span></a>
-    <a class="social-link" href="https://open.spotify.com/intl-ja/artist/6hmC01ibmH7YxREDOvLaqE" target="_blank" rel="noopener">Spotify<span class="sns-tooltip">Spotifyで聴く</span></a>
-    <a class="social-link" href="https://discord.gg/bVskVWpy5M" target="_blank" rel="noopener">Discord<span class="sns-tooltip">Discordサーバー</span></a>
-  </footer>
+<div id="root" data-page="home"><canvas class="bub" data-live data-p="{&quot;on&quot;:true,&quot;color&quot;:&quot;#6f80ff&quot;,&quot;alpha&quot;:100,&quot;count&quot;:52,&quot;min&quot;:2,&quot;max&quot;:12,&quot;lift&quot;:40,&quot;drag&quot;:50,&quot;sway&quot;:45,&quot;dot&quot;:3,&quot;fps&quot;:8}" aria-hidden="true"></canvas><div class="page"><main><section class="hero" data-sec="hero" style="--hh:900px;--h0:978;--mhx:868">
+<h1 class="vh">読谷あかね</h1><svg class="vh" aria-hidden="true"><filter id="sil" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feFlood style="flood-color:var(--bg)"/><feComposite in2="SourceAlpha" operator="in"/></filter></svg><div class="stage"><div class="ft bold" style="--x:28.62;--ty:-5.52%;--mx:32.76;--mty:-1.23%;--fs:185px;--mfs:51px;--r:0deg;--mr:0deg;color:#000000">読谷あかね</div><div class="ft bold" style="--x:62.93;--ty:19.3%;--mx:62.93;--mty:19.3%;--fs:49px;--mfs:19px;--r:0deg;--mr:0deg;color:#000000">Yomitan Akane</div><div class="decor back m-back" style="--x:11.6;--y:31.57;--w:320;--mx:11.6;--my:31.57;--mw:176;--r:0deg;--f:1;--mr:0deg;--mf:1"><img src="assets/img/Desktop_Icon-4ff439a6.webp" width="539" height="896" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:20.56;--y:48.24;--w:208;--mx:9.49;--my:50.99;--mw:114;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.844"><img src="assets/img/Window_I_am_not_a_robot-34344d6f.webp" width="969" height="294" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:76.85;--y:61.47;--w:172;--mx:81.92;--my:60.83;--mw:95;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.372"><img src="assets/img/Window_OK-6ec3b27d.webp" width="426" height="152" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:98.99;--y:49.03;--w:172;--mx:98.99;--my:49.03;--mw:95;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.157"><img src="assets/img/Window_OK-6ec3b27d.webp" width="426" height="152" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:13.49;--y:88.81;--w:172;--mx:76.2;--my:81.29;--mw:95;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.088"><img src="assets/img/Window_OK-6ec3b27d.webp" width="426" height="152" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:95.27;--y:70.35;--w:208;--mx:95.27;--my:70.35;--mw:114;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.624"><img src="assets/img/Window_I_am_not_a_robot-34344d6f.webp" width="969" height="294" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:3.28;--y:70.25;--w:172;--mx:3.28;--my:70.25;--mw:95;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.443"><img src="assets/img/Window_OK-6ec3b27d.webp" width="426" height="152" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:71.78;--y:40.24;--w:172;--mx:71.78;--my:40.24;--mw:95;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.263"><img src="assets/img/Window_Popup2-c79fabaa.webp" width="424" height="128" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:17.49;--y:74.9;--w:172;--mx:17.49;--my:74.9;--mw:95;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.539"><img src="assets/img/Window_Popup2-c79fabaa.webp" width="424" height="128" alt="" decoding="async" draggable="false"></div><div class="decor back m-back bob" style="--x:84.21;--y:92.45;--w:158;--mx:84.21;--my:92.45;--mw:87;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.891"><img src="assets/img/Window_Popup2-c79fabaa.webp" width="424" height="128" alt="" decoding="async" draggable="false"></div>
+<div class="wins"><section class="win px light" style="--x:18.62;--y:580px;--w:204px;--fs:16px;--mx:59.5;--my:67.84;--i:0;--mfs:12px" aria-label="ショップ"><div class="tb"><h2>ショップ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="https://suzuri.jp/yomitan" target="_blank" rel="noopener"><span class="lt">SUZUR</span><span class="nw"><span class="lt">I</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:-2.01;--y:163px;--w:272px;--fs:24px;--mx:13.13;--my:14.44;--i:0.618;--mfs:14.4px" aria-label="SNS"><div class="tb"><h2>SNS</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic3" aria-hidden="true"></i><a class="lk" href="https://x.com/yomitanakane" target="_blank" rel="noopener"><span class="lt"></span><span class="nw"><span class="lt">X</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:65.75;--y:27px;--w:232px;--fs:16px;--mx:101.5;--my:39.48;--i:0.236;--mfs:12px" aria-label="音楽"><div class="tb"><h2>音楽</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic2" aria-hidden="true"></i><a class="lk" href="https://open.spotify.com/intl-ja/artist/6hmC01ibmH7YxREDOvLaqE?si=8kzOjn74Tuq-foWnw4eJPQ" target="_blank" rel="noopener"><span class="lt">Spotif</span><span class="nw"><span class="lt">y</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:99.21;--y:62px;--w:243px;--fs:24px;--mx:83.38;--my:5.84;--i:0.854;--mfs:14.4px" aria-label="コミュニティ"><div class="tb"><h2>コミュニティ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic1" aria-hidden="true"></i><a class="lk" href="https://discord.com/invite/bVskVWpy5M" target="_blank" rel="noopener"><span class="lt">Discor</span><span class="nw"><span class="lt">d</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:15.49;--y:237px;--w:224px;--fs:16px;--mx:1.08;--my:8.37;--i:0.472;--mfs:12px" aria-label="動画"><div class="tb"><h2>動画</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic1" aria-hidden="true"></i><a class="lk" href="https://www.nicovideo.jp/user/118174928" target="_blank" rel="noopener"><span class="lt">Niconic</span><span class="nw"><span class="lt">o</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:71.02;--y:259px;--w:232px;--fs:16px;--mx:98.03;--my:27.11;--i:0.09;--mfs:12px" aria-label="音楽"><div class="tb"><h2>音楽</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="https://music.apple.com/jp/artist/%E8%AA%AD%E8%B0%B7%E3%81%82%E3%81%8B%E3%81%AD/1691994334" target="_blank" rel="noopener"><span class="lt">Apple Musi</span><span class="nw"><span class="lt">c</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:81.33;--y:115px;--w:339px;--fs:24px;--mx:95.03;--my:31.9;--i:0.708;--mfs:12.9px" aria-label="音楽"><div class="tb"><h2>音楽</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic3" aria-hidden="true"></i><a class="lk" href="https://music.youtube.com/@yomitanakane" target="_blank" rel="noopener"><span class="lt">YouTube Musi</span><span class="nw"><span class="lt">c</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:106.24;--y:211px;--w:424px;--fs:32px;--mx:106.32;--my:11.36;--i:0.326;--mfs:12.9px" aria-label="音楽"><div class="tb"><h2>音楽</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic2" aria-hidden="true"></i><a class="lk" href="https://www.tunecore.co.jp/artists/Yomitan-Akane" target="_blank" rel="noopener"><span class="lt">TuneCoreJapa</span><span class="nw"><span class="lt">n</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:2.94;--y:345px;--w:216px;--fs:16px;--mx:-0.76;--my:31.69;--i:0.944;--mfs:12px" aria-label="動画"><div class="tb"><h2>動画</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic2" aria-hidden="true"></i><a class="lk" href="https://space.bilibili.com/3493282275395793" target="_blank" rel="noopener"><span class="lt">bilibil</span><span class="nw"><span class="lt">i</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:1.17;--y:510px;--w:308px;--fs:24px;--mx:102.66;--my:62.97;--i:0.562;--mfs:14.4px" aria-label="ショップ"><div class="tb"><h2>ショップ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic1" aria-hidden="true"></i><a class="lk" href="https://ctctyo.com/collections/ctcrecored-popup" target="_blank" rel="noopener"><span class="lt">CTC RECORD</span><span class="nw"><span class="lt">S</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:78.26;--y:450px;--w:240px;--fs:16px;--mx:-6.26;--my:58.29;--i:0.18;--mfs:12px" aria-label="ショップ"><div class="tb"><h2>ショップ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="https://store.line.me/stickershop/author/4734224/ja" target="_blank" rel="noopener"><span class="lt">LINEスタン</span><span class="nw"><span class="lt">プ</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:110;--y:649px;--w:360px;--fs:24px;--mx:53.78;--my:74.19;--i:0.798;--mfs:14.4px" aria-label="サブ"><div class="tb"><h2>サブ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic3" aria-hidden="true"></i><a class="lk" href="https://www.youtube.com/@YomitanSub" target="_blank" rel="noopener"><span class="lt">YouTube Su</span><span class="nw"><span class="lt">b</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:82.09;--y:377px;--w:200px;--fs:16px;--mx:91.84;--my:51.38;--i:0.416;--mfs:12px" aria-label="カラオケ"><div class="tb"><h2>カラオケ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic3" aria-hidden="true"></i><a class="lk" href="https://www.clubdam.com/karaokesearch/?keyword=%E8%AA%AD%E8%B0%B7%E3%81%82%E3%81%8B%E3%81%AD" target="_blank" rel="noopener"><span class="lt">DA</span><span class="nw"><span class="lt">M</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:64.46;--y:708px;--w:162px;--fs:16px;--mx:16.68;--my:62.64;--i:0.034;--mfs:12px" aria-label="サイト"><div class="tb"><h2>サイト</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic2" aria-hidden="true"></i><a class="lk" href="https://yomitanakane.hatenablog.com/" target="_blank" rel="noopener"><span class="lt">Blo</span><span class="nw"><span class="lt">g</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:-3.27;--y:796px;--w:208px;--fs:16px;--mx:-1.62;--my:76.22;--i:0.652;--mfs:12px" aria-label="サイト"><div class="tb"><h2>サイト</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic1" aria-hidden="true"></i><a class="lk" href="https://yomitanakane.myportfolio.com" target="_blank" rel="noopener"><span class="lt">旧H</span><span class="nw"><span class="lt">P</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:10.54;--y:49px;--w:393px;--fs:48px;--mx:-7.12;--my:1.24;--i:0.27;--mfs:21.8px" aria-label="動画"><div class="tb"><h2>動画</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="https://www.youtube.com/@yomitanakane" target="_blank" rel="noopener"><span class="lt">YouTub</span><span class="nw"><span class="lt">e</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light big" style="--x:22.83;--y:428px;--w:266px;--fs:32px;--mx:73.76;--my:57.6;--i:0.888;--mfs:19.2px" aria-label="ショップ"><div class="tb"><h2>ショップ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="https://yomitan-akane.booth.pm/" target="_blank" rel="noopener"><span class="lt">BOOT</span><span class="nw"><span class="lt">H</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:98.41;--y:342px;--w:232px;--fs:16px;--mx:71.5;--my:46.85;--i:0.506;--mfs:12px" aria-label="カラオケ"><div class="tb"><h2>カラオケ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic3" aria-hidden="true"></i><a class="lk" href="https://www.joysound.com/web/search/artist?match=1&amp;keyword=%E8%AA%AD%E8%B0%B7%E3%81%82%E3%81%8B%E3%81%AD" target="_blank" rel="noopener"><span class="lt">JOYSOUN</span><span class="nw"><span class="lt">D</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:81.63;--y:740px;--w:208px;--fs:16px;--mx:3.67;--my:69.25;--i:0.124;--mfs:12px" aria-label="サブ"><div class="tb"><h2>サブ</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic2" aria-hidden="true"></i><a class="lk" href="https://x.com/yomitansub" target="_blank" rel="noopener"><span class="lt">X Su</span><span class="nw"><span class="lt">b</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section>
+<section class="win px light" style="--x:73.06;--y:806px;--w:212px;--fs:16px;--mx:103.04;--my:71.46;--i:0.742;--mfs:12px" aria-label="SNS"><div class="tb"><h2>SNS</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic1" aria-hidden="true"></i><a class="lk" href="https://bsky.app/profile/yomitanakane.bsky.social" target="_blank" rel="noopener"><span class="lt">Bluesk</span><span class="nw"><span class="lt">y</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section></div><div class="chara" data-blink="0.2,2" style="--x:49.64;--t:0.0622;--off:0px;--hv:0.9378;--hp:1631px;--mx:49.64;--mt:0.059;--mh:801.8px"><img src="assets/img/Yomitan_Full-fdb1b416.webp" width="1998" height="3628" alt="読谷あかね" decoding="async" draggable="false" fetchpriority="high"></div></div></section><script>(function(n){var p=-1;document.querySelectorAll('.ic').forEach(function(e){var k;do{k=Math.random()*n|0}while(n>1&&k===p);p=k;e.className='ic ic'+k})})(4)</script><section class="works" data-sec="works" id="works"><div class="stage"><div class="ft bold" style="--x:0.88;--ty:108.79%;--mx:2.17;--mty:113.58%;--fs:32px;--mfs:17px;--r:0deg;--mr:0deg;color:#000000">読谷あかね<br>Yomitan Akane</div>
+<div class="exp px" style="--eh:900px;--cols:3;--side:340px;--mcols:3;--meh:692px;--mside:min(calc(var(--side)*.3),32%)">
+<div class="tabs"><div class="tab on"><i class="fi" aria-hidden="true"></i><h2 class="cur">MV</h2><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:9;--gh:9" viewBox="0 0 9 9" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM7 0h1v1h-1zM0 1h3v1h-3zM6 1h3v1h-3zM1 2h3v1h-3zM5 2h3v1h-3zM2 3h5v1h-5zM3 4h3v1h-3zM2 5h5v1h-5zM1 6h3v1h-3zM5 6h3v1h-3zM0 7h3v1h-3zM6 7h3v1h-3zM1 8h1v1h-1zM7 8h1v1h-1z"/></svg></span></div><span class="btns" aria-hidden="true"><svg class="g g-bar" style="--gw:9;--gh:9" viewBox="0 0 9 9" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M0 4H9V5H0z"/></svg><svg class="g g-box" style="--gw:9;--gh:9" viewBox="0 0 9 9" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M0 0H9V9H0zM1 1V8H8V1z"/></svg><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:9;--gh:9" viewBox="0 0 9 9" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM7 0h1v1h-1zM0 1h3v1h-3zM6 1h3v1h-3zM1 2h3v1h-3zM5 2h3v1h-3zM2 3h5v1h-5zM3 4h3v1h-3zM2 5h5v1h-5zM1 6h3v1h-3zM5 6h3v1h-3zM0 7h3v1h-3zM6 7h3v1h-3zM1 8h1v1h-1zM7 8h1v1h-1z"/></svg></span></span></div>
+<div class="addr"><button type="button" class="nav-b" disabled aria-label="戻る"><svg class="g g-back" style="--gw:12;--gh:9" viewBox="0 0 12 9" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M0 5V4H1V3H2V2H3V1H4V0H6V1H5V2H4V3H3V4H12V5H3V6H4V7H5V8H6V9H4V8H3V7H2V6H1V5z"/></svg></button><button type="button" class="nav-f" disabled aria-label="進む"><svg class="g g-fwd" style="--gw:12;--gh:9" viewBox="0 0 12 9" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M0 5V4H9V3H8V2H7V1H6V0H8V1H9V2H10V3H11V4H12V5H11V6H10V7H9V8H8V9H6V8H7V7H8V6H9V5z"/></svg></button><div class="crumb"><i class="fi" aria-hidden="true"></i><svg class="g g-sep" style="--gw:3;--gh:5" viewBox="0 0 3 5" aria-hidden="true" focusable="false"><path d="M0 0h1v1h-1zM0 1h2v1h-2zM1 2h2v1h-2zM0 3h2v1h-2zM0 4h1v1h-1z"/></svg><span>読谷あかね</span><svg class="g g-sep" style="--gw:3;--gh:5" viewBox="0 0 3 5" aria-hidden="true" focusable="false"><path d="M0 0h1v1h-1zM0 1h2v1h-2zM1 2h2v1h-2zM0 3h2v1h-2zM0 4h1v1h-1z"/></svg><span class="cur">MV</span></div></div>
+<nav class="qa" aria-label="クイック アクセス"><button type="button" data-cat="music" aria-current="true"><i class="fi" aria-hidden="true"></i><span>MV</span></button><button type="button" data-cat="stream"><i class="fi" aria-hidden="true"></i><span>音源</span></button><button type="button" data-cat="movie"><i class="fi" aria-hidden="true"></i><span>映像</span></button><button type="button" data-cat="site"><i class="fi" aria-hidden="true"></i><span>サイト</span></button><button type="button" data-cat="event"><i class="fi" aria-hidden="true"></i><span>イベント</span></button><button type="button" data-cat="illust"><i class="fi" aria-hidden="true"></i><span>イラスト</span></button><button type="button" data-cat="other"><i class="fi" aria-hidden="true"></i><span>その他</span></button></nav>
+<div class="panes"><div class="pane icons" data-pane="music" data-n="33"><div class="files"><a class="file" href="https://www.youtube.com/watch?v=jf3x9xuYEyI" target="_blank" rel="noopener" data-c="映像編集：わたぴー"><span class="th"><img src="assets/img/CrabClub-640e80a3.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">クラブ・クラブ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=JoWEhQTC5jw" target="_blank" rel="noopener"><span class="th"><img src="assets/img/WATCHNEW-c3ec0adc.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ヲチニュ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://youtu.be/dVLnkroSFAY" target="_blank" rel="noopener"><span class="th"><img src="assets/img/GUNUNU-750ecca0.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ぐぬぬ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://youtu.be/SNlR_U4CoPA?si=DjziOwdG6DqMp52x" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Ikomiki-e5a4988f.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">已己巳己 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=n87PL8pwMfw" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Dodo-9780eec2.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">同⇆同 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=rXBqYHwNu0Y" target="_blank" rel="noopener" data-c="映像：1時,コサンジ"><span class="th"><img src="assets/img/Build-3cbdd048.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ビルド・トゥ・スクラップ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=hXtsNr2S_Uo" target="_blank" rel="noopener" data-d="プロモーション：HoYoverse" data-c="式部めぐり,大月,さぶろう,dedeen,桜木しの,れでぃば,tugutugu,荒木悟"><span class="th"><img src="assets/img/Neiro-68707286.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ネイロノーツ feat. 式部めぐり</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=yNqhf9yi52g" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Zuzu-92253223.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">図々しい報酬系 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=xpCwtcNNr2o" target="_blank" rel="noopener"><span class="th"><img src="assets/img/REAPER-d67e6f8b.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">リーパー / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=BxsOTeSIe6E" target="_blank" rel="noopener"><span class="th"><img src="assets/img/MANURE-7915de85.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">マニュア / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=aF2Ws_2-meQ" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Jack-a36a5ee0.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">寂句 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=Pea-FqG0IbY" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Kienai-d044fd19.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">消えないファイル / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=WOHp65f_B-U" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Gold-0393ad0d.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ゴールドレディ / ナツメイツキ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=f34CglFrtDw" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Brain-bacbaa3d.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ブレインウォッシャー / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=Rj-7bKAsNfk" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Awase-c4a0209d.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">合わせ鏡のウワサ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=6U0x5iWz5tI" target="_blank" rel="noopener"><span class="th"><img src="assets/img/FunArc-0fd1023b.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">虹捜索 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=6HaK8MsAFNw" target="_blank" rel="noopener" data-c="絵：えいりな刃物"><span class="th"><img src="assets/img/Nigegachi_Re-24cd925b.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">逃ゲガチ (強制収録ver)</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=ATUpo33OvdA" target="_blank" rel="noopener"><span class="th"><img src="assets/img/2Daime-1a05a37a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">2代目閻魔 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=he3k2JuUDxo" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Asa-b0a190cc.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">【必見】朝の作り方 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" role="link" tabindex="0"><span class="th"><img src="assets/img/Sema-9efbc237.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">狭っ苦しくてしゃあないわ / 重音テト</span></a>
+<a class="file" href="https://www.youtube.com/watch?v=F1KTpY09Ls0" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Moguriaru-3ccbcf3a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">潜リ在ル / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=06HoljQ_WCI" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Makkura-2695b9e7.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">真っっっっっ暗 / 葛駄夜音</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=WRYbwMgsmj8" target="_blank" rel="noopener" data-d="ゼンレスゾーンゼロ イメージソング" data-c="藍月なくる,えいりな刃物,荒木悟"><span class="th"><img src="assets/img/SHARK-40e7c291.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『SHARK』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=TBIvvgmUg2E" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Sakkasu-989918d2.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">擦過ス / 歌愛ユキ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=m5FMGvOPWd8" target="_blank" rel="noopener"><span class="th"><img src="assets/img/XToshin-14c3f18f.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">X頭身 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=vHPSa4DNXOs" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Quibble-b50a5a6c.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">十何心月 / 和音マコ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=rWcm2w1e8l0" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Nigegachi-96f1f03c.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">逃ゲガチ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=YpVk-5YdiQI" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Teigashitsu-f92d8786.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">低画質の人 / 重音テト・ナースロボ_タイプT</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=e7Hv0hRFJzY" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Jumpup-86e427ef.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">じゃんぱ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=yFGwKkONYE4" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Amida-2a1b95a4.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">あみだくじ / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=ZTT_I9R0qac" target="_blank" rel="noopener"><span class="th"><img src="assets/img/AB-54dc3ed6.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ABテスト / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=RhKKtWOUU4U" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Kaihyo-2eb1b798.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">開票速報 / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=Xn-JobZlsQo" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Chilly-7df7fc3a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">散り散り / 重音テト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a></div></div>
+<div class="pane details pics" data-pane="stream" data-n="12" hidden><div class="dh" aria-hidden="true"><span>名前</span><span>日付</span><span>種類</span></div><div class="files"><a class="file" href="https://yomitan-akane.booth.pm/items/8271541" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/2ndAlbum-246c11a1.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">2nd Album『ここはどこだ』</span></span><span class="c-d">2026</span><span class="c-k">アルバム</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=NeBumfydQsI" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Interlink-b95ec6f1.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『モアレ』(Kasane Interlink)</span></span><span class="c-d">2026</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=2kWrCtMgras" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Kotoba2-a2c43478.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『已己巳己』『音と言葉マイクリレー』(音と言葉 第二版)</span></span><span class="c-d">2026</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=dv0TEBkP9Tk" target="_blank" rel="noopener" data-d="他ブックレットイラスト等"><span class="c-n"><span class="ti"><img src="assets/img/ZenbuOre3-967831d4.webp" width="477" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『異化効果』(全部俺PART lll)</span></span><span class="c-d">2026</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=DQn4SdnYTxo" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Listening-3e8755b2.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">2nd Album『ここはどこだ』リスニングテスト</span></span><span class="c-d">2026</span><span class="c-k">XFD</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.tkma.co.jp/new_release_detail/TKCA-75305.html" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/BDT-316d0016.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『散り散り』(0401 - The Best Days of 重音テト 2026)</span></span><span class="c-d">2026</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=-itXNDgEaYs" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Henko-a0ba2037.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『惑星ビリヤード』(玉手箱「偏光」)</span></span><span class="c-d">2026</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=HQSKcifqK1Y" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Breakpxl-8499019f.webp" width="607" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『ビルド・トゥ・スクラップ』(Break pxl)</span></span><span class="c-d">2025</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=ANrKWMxK844" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/BodoVoca-a3f7f45a.webp" width="596" height="620" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『10枚の絵でしりとりしながら曲作りたい』(ボドボカ)</span></span><span class="c-d">2025</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=6YRF1jCQ9mY" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Kotoba1-4bdb524b.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『丌∘☋☡卅』(音と言葉)</span></span><span class="c-d">2025</span><span class="c-k">コンピ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://linkco.re/EvEERUN4" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/1stAlbum-394ed2f9.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">1st Album『どこに行くの』</span></span><span class="c-d">2024</span><span class="c-k">アルバム</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=LfPTg-DSr2A" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/XFD1-6334c715.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">1st Album『どこに行くの』XFD</span></span><span class="c-d">2024</span><span class="c-k">XFD</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a></div></div>
+<div class="pane icons" data-pane="movie" data-n="51" hidden><div class="files"><a class="file" href="https://www.youtube.com/watch?v=2z1wHcvRC6I" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Akui-35ccf9f2.webp" width="480" height="270" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ぬゆり『悪意が垂る』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=bNPzF89addE" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Poi-96bde141.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">雨良『ぽい』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=gYKcj3NEgiw" target="_blank" rel="noopener" data-d="編集を担当" data-c="(公募イラストを全採用)"><span class="th"><img src="assets/img/ZEUS-c51fdea8.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">DÉ DÉ MOUSE &amp; KAJI『ZEUS』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=IxSvgPhdc8c" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Jakusha-55d849ce.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">えいぷ『弱者のマーチ』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=7WGmWlaYMzI" target="_blank" rel="noopener" data-d="編集・背景を担当" data-c="(多数のため省略)"><span class="th"><img src="assets/img/QED-fae452f3.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">Sou『Q.E.D.』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=Za6ZyIhxnqE" target="_blank" rel="noopener" data-c="編集：れでぃば(hifumi,inc.)"><span class="th"><img src="assets/img/Tozen-da1882f5.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">感状線『と～ぜんっ！』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=_03T0i2UpRw" target="_blank" rel="noopener" data-d="一部編集を担当" data-c="えいりな刃物,廣井結実,Cube,ミジンコ,荒木悟"><span class="th"><img src="assets/img/Electric-6879acc3.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テクノポップ・有機・シンセサイザーちゃん『エレクトリック・ミラージュ・感情』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=BaAutzIHNV4" target="_blank" rel="noopener" data-d="一部パートを担当" data-c="がちゃ,めだまやき,れたすじろう,Rumi(ルミリンゴ)"><span class="th"><img src="assets/img/Bomb-3c6c1ed4.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">私立パラの丸高校『!! Bomb Cute Bomb !!』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=FfsIKxn8SBM" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Osu-7467a8e6.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">佐藤ちなみに『押ス』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=4TEHMXrSlS0" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Timeout-b22e35fe.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">原口沙輔『タイムアウト代替ノイド』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=njKdvdYQ-xE" target="_blank" rel="noopener"><span class="th"><img src="assets/img/FQ-91093a69.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">サツキ『ファサード・クエスチョン』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=zLiRb7NzQBk" target="_blank" rel="noopener"><span class="th"><img src="assets/img/EoF-a005fd6a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ミ瑞『エンド・オブ・フェイク！』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=OEEZsnQCJFA" target="_blank" rel="noopener"><span class="th"><img src="assets/img/UFO-37c0fc47.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">タケノコ少年『ユーエフオーにさらわれたい』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=YX40ZDUIJT8" target="_blank" rel="noopener" data-d="編集を担当" data-c="my0nruri,torishima,廣井結実,Mikuron.,三束,もふじろ～。"><span class="th"><img src="assets/img/Allegro-8a85890a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">春野『アレグロ』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=wzUnRwoZ8yU" target="_blank" rel="noopener"><span class="th"><img src="assets/img/REEL-d04cc9ca.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">REEL</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=A2t0hvZTO4s" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Manshin-ddd0369e.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">とうかさ『満身創痍』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=5rblP8pcRrI" target="_blank" rel="noopener" data-d="編集を担当" data-c="Animation:れでぃば"><span class="th"><img src="assets/img/Strategy-bfc8f816.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">AZKi『まいすとらてじー！』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=lTUVw7wd5qY" target="_blank" rel="noopener" data-d="編集を担当" data-c="Animation:えいりな刃物"><span class="th"><img src="assets/img/UTuber-07daa90d.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ピノキオピー『ユーチューバー』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=TC_D5ntB-O8" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Tanatofobia-c1c973e2.webp" width="576" height="576" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">キタニタツヤ『タナトフォビア』縦型広告</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=6q88TNAjLNA" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Mosaic-e3b15895.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">しゃいと『もザいク』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1800104831966957773?s=20" target="_blank" rel="noopener" data-d="ライブ映像・音効"><span class="th"><img src="assets/img/DISH-523bd148.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">DISH//ファンクラブ『皿組GOLD』紹介アニメーション</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=A8TnJL116r0" target="_blank" rel="noopener" data-d="編集を担当" data-c="illusts:my0nruri"><span class="th"><img src="assets/img/Salad-10e26a87.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">なみぐる『言葉がサラダになっていく』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=jneo_p9h6WI" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Atamanita-4e2184f2.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">えいぷ『頭ン痛』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=UqTd2xkHWcI" target="_blank" rel="noopener" data-c="映像補佐：えいりな刃物,のをか,れでぃば"><span class="th"><img src="assets/img/Hazard-65b0a8f0.webp" width="600" height="338" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">遊遊『ハザードシンボル』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=pMcPu-grMmg" target="_blank" rel="noopener" data-d="編集を担当" data-c="Director&amp;Animator：えいりな刃物"><span class="th"><img src="assets/img/NIKE-c219d1f5.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">NIKE AIR MAX／ずっと真夜中でいいのに。「にらちゃん集結」篇CM</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=munNqjxUfNk" target="_blank" rel="noopener"><span class="th"><img src="assets/img/film-54ca3990.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">harha『film』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=ofG5dtdRB-A" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Struggle-90e733c4.webp" width="600" height="338" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">堀江晶太 feat.棗いつき『ストラゴヴィゴス』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=kHo1oGgvb4Q" target="_blank" rel="noopener" data-d="編集を担当" data-c="Director&amp;Animator：えいりな刃物"><span class="th"><img src="assets/img/Usseewa-4085bac0.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ハルマ『うっせぇわ covered』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1739145499956154464?s=20" target="_blank" rel="noopener" data-d="構成・編集・台詞配置を担当" data-c="楽曲：フロクロ"><span class="th"><img src="assets/img/IRIAM-27aadd4a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">Vtuberアプリ「IRIAM」WebCM</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=pd5--dCzfhw" target="_blank" rel="noopener" data-d="編集を担当" data-c="Director&amp;Animator：えいりな刃物"><span class="th"><img src="assets/img/Friction-9e324831.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">春猿火『friction（Remix）feat. 梓川』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=y3NuyLH4QBo" target="_blank" rel="noopener" data-c="監修：水島精二(Hifumi,inc.)"><span class="th"><img src="assets/img/999-aadaa357.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">銀河鉄道999ミュージックビデオ制作プロジェクト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=CSF86YtCs3g" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Tango-bb2c4d4e.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">Tonbi『赤椿のタンゴ』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=sHA7CXeRKis" target="_blank" rel="noopener" data-d="編集を担当" data-c="Director&amp;Animator：えいりな刃物"><span class="th"><img src="assets/img/NightLoop-293d2c60.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">大神ミオ『ナイトループ』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=WherGO6ppHM" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Kesho-96d546ce.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">神野メイ『愛の化粧』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=UPztJYCAnO4" target="_blank" rel="noopener" data-d="脚本を担当" data-c="陽,吉永 藍,LINTALO,kouko (emma)"><span class="th"><img src="assets/img/Planetes-6bfbdc5b.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">seiza『プラネテス』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=WCnQNQk_dtI" target="_blank" rel="noopener" data-c="編集：柯ノ月"><span class="th"><img src="assets/img/EO-6721598c.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">夏昏サカナ『エオ』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=LdTubEzUrH4" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Knock-0b279163.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">來-Ray-『Knock Knock』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=N83YUgomNaA" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Taida-65aee9f1.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">木弟子『あゝ怠惰』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=UFq41qaMLaM" target="_blank" rel="noopener" data-c="編集：雪乃"><span class="th"><img src="assets/img/Choritsu-fb3e1861.webp" width="640" height="272" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">やまぐち『調律と呼吸器』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=dTSLQsRilH4" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Lovin-e320d7b7.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ピーチパイボーイズ『ラビンソン』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=LzHRf3gmMp0" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Chu-2b3380c0.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">あたし『ちゅーして』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1631580169898184704?s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Doughnut-34921183.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">短編</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1625781971375869953?s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Mensetsu-55a90536.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">短編</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=YY9Xk3J9ioU" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Zero-30613352.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">Sohbana『はなれあうゼロ』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=W7hQILue98U" target="_blank" rel="noopener" data-c="Illustration - pikuson"><span class="th"><img src="assets/img/Polyh-7048e15a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">saireki『ポリへドロン』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=TO5vNy3GplI" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Nightlabo-c21276f8.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">神野メイ『ナイトラボ』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=jDfTsXAO2DU" target="_blank" rel="noopener"><span class="th"><img src="assets/img/DominoMask-5cbc1620.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">來-Ray-『Domino Mask』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1589203261999185920?s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Vegetable-57b6e586.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">短編</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1562726482882936833?s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/MagicGirl-22c1f397.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">短編</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=Xgtk9BJr1OY" target="_blank" rel="noopener" data-d="一部彩色のみ担当"><span class="th"><img src="assets/img/au-b3eb38a3.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">au『その先に、「好き」な世界がきっとある。』CM</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=bbGgNYhufYw" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Fontaine-c30da47e.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">泉 / Fontaine</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a></div></div>
+<div class="pane details pics" data-pane="site" data-n="5" hidden><div class="dh" aria-hidden="true"><span>名前</span><span>日付</span><span>種類</span></div><div class="files"><a class="file" href="https://yomitanakane.com/words/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/WORDS-e5d01725.webp" width="150" height="150" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">WORDS</span></span><span class="c-d">2026</span><span class="c-k">Webサイト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://yomitanakane.com/Psychopath-test/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Psychopath-59b52d20.webp" width="150" height="150" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">サイコパステスト</span></span><span class="c-d">2026</span><span class="c-k">Webサイト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://yomitanakane.com/YomitanQ/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/YomitanQ-184bd56c.webp" width="200" height="200" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">検索可能クイズYomitanQ</span></span><span class="c-d">2026</span><span class="c-k">Webサイト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://yomitanakane.com/StartYO/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/StartYO-935c4fab.webp" width="256" height="256" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">読谷あかねの「よ」で始まる言葉当て</span></span><span class="c-d">2026</span><span class="c-k">Webサイト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://yomitanakane.com/Anagram/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Anagram-82cf2316.webp" width="150" height="150" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">激ムズアナグラム</span></span><span class="c-d">2026</span><span class="c-k">Webサイト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a></div></div>
+<div class="pane details pics" data-pane="event" data-n="15" hidden><div class="dh" aria-hidden="true"><span>名前</span><span>日付</span><span>種類</span></div><div class="files"><a class="file" href="https://tribalcon.zaiko.io/ja/e/night-hike-2026-makuhari" target="_blank" rel="noopener" data-d="VIDEO GACHA"><span class="c-n"><span class="ti"><img src="assets/img/NIGHTHIKE_Makuhari-a034cf48.webp" width="280" height="280" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">NIGHT HIKE幕張</span></span><span class="c-d">2026</span><span class="c-k">トーク</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://nighthike.net/news/zj0kA7FG" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/FOUND0-0a1f6582.webp" width="423" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">FOUND0</span></span><span class="c-d">2026</span><span class="c-k">DJ・トーク</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://twipla.jp/events/727217" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Vocachiba-9c8aaf66.webp" width="580" height="493" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">Vocation Chiba Vol.115</span></span><span class="c-d">2026</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://nighthike.net/news/yJvkULjM" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/NIGHTHIKE26-9a6256d7.webp" width="480" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">NIGHT HIKE -scramble-‘26</span></span><span class="c-d">2026</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://t.pia.jp/pia/event/event.do?eventBundleCd=b2563707" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/TetoLive2026-4ddb6024.webp" width="453" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テトライブ2026</span></span><span class="c-d">2026</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://livepocket.jp/e/16x_u" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/VideoLAN-edcd89f9.webp" width="452" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">VideoLAN</span></span><span class="c-d">2026</span><span class="c-k">トーク</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://tetosonic.jp/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/TetoSonic-c92d8980.webp" width="640" height="407" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テトソニック2026</span></span><span class="c-d">2026</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://hkcm.jimdofree.com/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Syllabus-e9217454.webp" width="232" height="328" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">再終教育（syllabus）アフタートーク</span></span><span class="c-d">2025</span><span class="c-k">トーク</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://digitalstars.club/hmds25/index.html" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/DegiSta-231cb4f5.webp" width="640" height="330" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">DigitalStars2025</span></span><span class="c-d">2025</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://nighthike.net/news/k_nszOdL" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/NIGHTHIKE2025-f854863a.webp" width="480" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">NIGHT HIKE Mid 2025 supported by ジンドゥー</span></span><span class="c-d">2025</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/vocabuki/status/1936771325672259805?s=20" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/TetoNightF-bb80d9f2.webp" width="453" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">重音テトナイト</span></span><span class="c-d">2025</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://live.nicovideo.jp/watch/lv346437453" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Hello-daa23b81.webp" width="576" height="324" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">はろー！にゅ～みゅーじっく！vol.24</span></span><span class="c-d">2025</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://twipla.jp/events/624698" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Vocatama-71828ba2.webp" width="453" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ボカタマ vol.3</span></span><span class="c-d">2024</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://twipla.jp/events/620109" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Pachimira-39ea9ee5.webp" width="453" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">第2回パチミラ福岡</span></span><span class="c-d">2024</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://twipla.jp/events/567638" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/TetoKuraF-7c2de61f.webp" width="586" height="413" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テトクラ！</span></span><span class="c-d">2024</span><span class="c-k">DJ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a></div></div>
+<div class="pane icons" data-pane="illust" data-n="9" hidden><div class="files"><a class="file" href="https://x.com/yomitanakane/status/2116419185547132975?a=OD_rcAZiW2hTcAUrPlw&amp;s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/HALLOWEEN-68bf9423.webp" width="400" height="500" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ハロウィンイラスト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/2060283503816663067?s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Tomocolle-5710107b.webp" width="560" height="560" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">#トモダチコレクションわくわく生活の服を着せて描く</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://eipu.booth.pm/items/7922942" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Acrylic_Jakusha-0a7cd57b.webp" width="457" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テト 『弱者のマーチ』 アクスタキーホルダー</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://eipu.booth.pm/items/7720762" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Acrylic_Atama-83766e8a.webp" width="457" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テト 『頭ン痛』 アクスタキーホルダー</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.seidosha.co.jp/book/index.php?id=4078&amp;status=published" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Eureka-0771f50d.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ユリイカ2025年11月号　特集＝原口沙輔</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1973692034696491111?s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/2Daime_3m-6a889a95.webp" width="582" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">2代目閻魔300万再生記念イラスト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=k62uKjBF2yU" target="_blank" rel="noopener" data-c="編集：藤原ハガネ"><span class="th"><img src="assets/img/Hibo-d7c3924b.webp" width="640" height="349" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">えいぷ『誹謗熱中症』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://x.com/yomitanakane/status/1821924404655485227?s=20" target="_blank" rel="noopener"><span class="th"><img src="assets/img/1st_Chilly-61512787.webp" width="533" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">1st Albumリリース記念イラスト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=3MOEy2ZTJto" target="_blank" rel="noopener"><span class="th"><img src="assets/img/Over-ac4a7bce.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">えいぷ『オーバーライド - 頭ン痛 Remix』</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a></div></div>
+<div class="pane details pics" data-pane="other" data-n="19" hidden><div class="dh" aria-hidden="true"><span>名前</span><span>日付</span><span>種類</span></div><div class="files"><a class="file" href="https://youtu.be/sRD6CE_c6H8?si=tjYYoIa2orLt_Ki1" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Circle-c4076873.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">〇</span></span><span class="c-d">2026</span><span class="c-k">DJMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://youtu.be/B-nUHn-z9pk" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Liminal-ad43d67a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">読谷あかねのリミナルスペースお散歩日記</span></span><span class="c-d">2026</span><span class="c-k">DJMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.nicovideo.jp/watch/sm46359764" target="_blank" rel="noopener" data-d="テトライブ2026の上映動画" data-c="フロクロ,原口沙輔,読谷あかね,マサラダ,マキシウキョウ"><span class="c-n"><span class="ti"><img src="assets/img/TetoGassaku-fba2ce97.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">【テトライブ2026】重音テト合作【DJタイム】</span></span><span class="c-d">2026</span><span class="c-k">DJMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://yomitan-akane.booth.pm/items/8394486" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Quiz-a7b5ed2e.webp" width="453" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">たぶん誰でも楽しめるクイズ</span></span><span class="c-d">2026</span><span class="c-k">クイズ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://youtube.com/shorts/qhYLDgKTcoY?si=24XVTW2AKqFxTJU6" target="_blank" rel="noopener" data-d="楽曲制作" data-c="Pensil./えいりな刃物/わたぴー"><span class="c-n"><span class="ti"><img src="assets/img/CTC2Monitor-31fa6a73.webp" width="360" height="640" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">CTC RECORDS HYPER POPUP EXTEND モニター映像</span></span><span class="c-d">2026</span><span class="c-k">楽曲制作</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://prtimes.jp/main/html/rd/p/000000014.000165142.html" target="_blank" rel="noopener" data-d="グッズ・展示"><span class="c-n"><span class="ti"><img src="assets/img/CTC2-d5956330.webp" width="640" height="256" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">CTC RECORDS HYPER POPUP EXTEND</span></span><span class="c-d">2026</span><span class="c-k">展示</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://ctctyo.com/collections/ctcrecored-popup" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/CTCGoods1-b53ae11a.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">CTC RECORDS各種グッズ</span></span><span class="c-d">2026</span><span class="c-k">グッズ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://prtimes.jp/main/html/rd/p/000000012.000165142.html" target="_blank" rel="noopener" data-d="グッズ・展示"><span class="c-n"><span class="ti"><img src="assets/img/CTC1-ad276a64.webp" width="600" height="340" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">CTC RECORDS HYPER POP UP STORE</span></span><span class="c-d">2026</span><span class="c-k">展示</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.nicovideo.jp/watch/sm45272051" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/TetoNight-f7dae80a.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テトナイトごめんなさいセットリスト</span></span><span class="c-d">2025</span><span class="c-k">DJMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=FdcXJ5fcRj4" target="_blank" rel="noopener" data-d="稲葉曇『ひみつの小学生』REMIX" data-c="映像：こまり"><span class="c-n"><span class="ti"><img src="assets/img/Himitsu-bc780b33.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ひみつの小学生 近所 通学路 明るめ 色違い シークレット 水陸両用 誰</span></span><span class="c-d">2025</span><span class="c-k">REMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://vocaloid-collection.jp/2025-winter/playlist/creator/77500458/" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Tanbo-5d7a46b4.webp" width="561" height="271" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ボカコレプレイリスト「探ボ」</span></span><span class="c-d">2025</span><span class="c-k">プレイリスト</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=G2Nt_1YXJlw" target="_blank" rel="noopener" data-d="Sohbana『ボーイズセイハロウ』Remix" data-c="えいりな刃物,わたぴー"><span class="c-n"><span class="ti"><img src="assets/img/BSH-bcaae221.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">ボーイズセイハロウ 超体操バージョンREMIX</span></span><span class="c-d">2024</span><span class="c-k">REMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://suzuri.jp/yomitan" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/SUZURI-2b31c223.webp" width="600" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">SUZURIグッズ</span></span><span class="c-d">2024</span><span class="c-k">グッズ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=w02A1rBoJGk" target="_blank" rel="noopener" data-d="0:00-0:56 映像/2:29-2:45 4:47- 音声"><span class="c-n"><span class="ti"><img src="assets/img/CDs2-2c1fc603.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">どうにかなっちゃいそう！(rework by CDs)</span></span><span class="c-d">2024</span><span class="c-k">REMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=ZiJR8Tzx1Oo" target="_blank" rel="noopener" data-d="0:42-1:09 2:44-3:09 映像(Animation:えいりな刃物)"><span class="c-n"><span class="ti"><img src="assets/img/CDs1-c47a9fda.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">可愛くてごめん (rework by CDs)</span></span><span class="c-d">2024</span><span class="c-k">REMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://store.line.me/stickershop/product/26616370/ja" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/LINEChilly-d1b64259.webp" width="640" height="583" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">『散り散り』LINEスタンプ</span></span><span class="c-d">2024</span><span class="c-k">LINEスタンプ</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.nicovideo.jp/watch/sm43916102" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Tetokura-eb9e4465.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">テトクラごめんなさいセットリスト</span></span><span class="c-d">2024</span><span class="c-k">DJMIX</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://www.youtube.com/watch?v=9uUpcLP6rCo" target="_blank" rel="noopener" data-d="MV内に『読谷あかね』が登場"><span class="c-n"><span class="ti"><img src="assets/img/Greeeen-e6d3ca44.webp" width="640" height="360" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">GReeeeN - ひらり【ジャンプルーキー！コラボMV】</span></span><span class="c-d">2023</span><span class="c-k">その他</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a>
+<a class="file" href="https://manga.nicovideo.jp/comic/55592" target="_blank" rel="noopener"><span class="c-n"><span class="ti"><img src="assets/img/Comic-5a9fa7c2.webp" width="629" height="600" alt="" decoding="async" draggable="false" loading="lazy"></span><span class="nm">読谷あかね</span></span><span class="c-d">2021</span><span class="c-k">漫画</span><i class="ga" aria-hidden="true"><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></i></a></div></div></div>
+<div class="status"><p class="st-n"><span class="cnt">33</span> 個の項目</p><p class="st-s" hidden></p><a class="open px" hidden target="_blank" rel="noopener">開く</a></div>
+</div></div></section></main><footer class="foot" data-sec="footer" style="--gap:320px;--mgap:320px;--a0:280;--ar:2000/393;--mar:2000/393;--cut:0.1;--mcut:0.1;--fa:0.79;--fh2:580px;--mfh:580px"><div class="film noise" style="--pfw:350px;--mfw:350px"><canvas data-live data-g="3" data-mg="3"></canvas></div><div class="land"><img src="assets/img/Hill-e51e7861.webp" width="2000" height="593" alt="" decoding="async" draggable="false" loading="lazy"></div><div class="land over"><img src="assets/img/Desktop_Bar-981f9430.webp" width="2000" height="267" alt="" decoding="async" draggable="false" loading="lazy" id="bar"></div>
+<div class="fts"></div><div class="stage"><div class="decor front m-front bob" style="--x:8.36;--y:44.27;--w:226;--mx:15.05;--my:23.18;--mw:102;--r:0deg;--f:1;--mr:0deg;--mf:1;--p:0.744"><img src="assets/img/Window_Bed_Teto-f0b349b9.webp" width="1200" height="837" alt="" decoding="async" draggable="false" loading="lazy"></div></div><section class="cw px" style="--x:98.52;--y:282;--w:360;--h:260;--mx:96.95;--my:182;--mw:172;--mh:200" aria-label="コラム"><div class="tb"><h2>コラム</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="cws"><ul><li><a href="column.html#cmy60pvpiil4"><span class="cd">2026/12/28</span><b>2026：グッドコンテンツ</b></a></li><li><a href="column.html#cmy5w5b20f6p"><span class="cd">2026/12/28</span><b>2026：活動振り返り</b></a></li><li><a href="column.html#cmy5b66sybfs"><span class="cd">2026/12/27</span><b>コラムについて</b></a></li></ul></div><a class="cwa" href="column.html"><span class="lt">Colum</span><span class="nw"><span class="lt">n</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></section><div class="sw" style="--x:65.14;--y:279;--w:360;--mx:9.85;--my:154;--mw:223;--fs:24px;--mfs:18px;--pdx:30px;--pdy:24px;--mdx:12px;--mdy:9px"><section class="win px light big" style="--n:18" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:17" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:16" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:15" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:14" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:13" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:12" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:11" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:10" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:9" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:8" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:7" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:6" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:5" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:4" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:3" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:2" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:1" aria-hidden="true"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html" tabindex="-1"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section><section class="win px light big" style="--n:0" aria-label="キャラクター"><div class="tb"><h2>キャラクター</h2><span class="btns"><span class="xb" aria-hidden="true"><svg class="g g-x" style="--gw:7;--gh:7" viewBox="0 0 7 7" aria-hidden="true" focusable="false"><path d="M1 0h1v1h-1zM5 0h1v1h-1zM0 1h3v1h-3zM4 1h3v1h-3zM1 2h5v1h-5zM2 3h3v1h-3zM1 4h5v1h-5zM0 5h3v1h-3zM4 5h3v1h-3zM1 6h1v1h-1zM5 6h1v1h-1z"/></svg></span></span></div><div class="wb"><i class="ic ic0" aria-hidden="true"></i><a class="lk" href="Character_Sheet.html"><span class="lt">設定資</span><span class="nw"><span class="lt">料</span><svg class="g g-arrow" style="--gw:8;--gh:8" viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path d="M2 0h6v1h-6zM2 1h6v1h-6zM4 2h4v1h-4zM3 3h2v1h-2zM6 3h2v1h-2zM2 4h2v1h-2zM6 4h2v1h-2zM1 5h2v1h-2zM6 5h2v1h-2zM0 6h2v1h-2zM0 7h1v1h-1z"/></svg></span></a></div></section></div></footer></div><a class="popup px" href="guideline.html"><i class="ic ic-pop" aria-hidden="true"></i><span><b>ガイドライン/コンタクト</b></span></a></div>
+<script src="assets/site.js?v=437e1b74"></script>
 
 </body>
 </html>
