@@ -60,6 +60,9 @@ html.p-home{font-size:max(12px,var(--base)*.75)}
 .details .nm{padding-right:14px}
 .cw{left:calc((100% - var(--mw)*1px)*var(--mx)/100);bottom:calc(var(--my)*1px);width:calc(var(--mw)*1px);height:calc(var(--mh)*1px)}
 .cw .tb{padding:0 6px 1px}
+.lw{font-size:var(--mfs);--h:var(--mh);--hide:calc((var(--mr) - var(--mhc))*100vw - var(--my)*1px)}
+.lm{gap:12px;padding:1px 7px 2px}
+.ld{font-size:var(--mds)}
 .cw .tb h2{font-size:max(12px,.75rem);line-height:1.25}
 .sw{--dx:var(--mdx);--dy:var(--mdy);left:calc((100% - var(--mw)*1px)*var(--mx)/100);bottom:calc(var(--my)*1px);width:calc(var(--mw)*1px)}
 .sw .no-p{display:block}

@@ -1,7 +1,7 @@
 /* ===== 基本 ===== */
 *,*::before,*::after{box-sizing:border-box}
 /* スクロールバーの場所を常に確保して、ページ・フォルダを切り替えても横にずれないようにする。--u は枠のドット1つぶん（site.js が画面の画素に合わせて整える） */
-/* 重なり：0 泡と白い膜 / 1 丘 / 2 テキスト / 3 後ろの装飾 / 4 ウィンドウ / 5 キャラクター・コラム・設定資料（この順に手前） / 6 フォルダと最下部のバー / 7 手前の装飾 */
+/* 重なり：0 泡と白い膜とLog / 1 丘 / 2 テキスト / 3 後ろの装飾 / 4 ウィンドウ / 5 キャラクター・コラム・設定資料（この順に手前） / 6 フォルダと最下部のバー / 7 手前の装飾 */
 html{--vh:900px;--u:var(--dot);--d:2px;--k:#000;--fh:"SH","SHF","X0","X1","X2","X3",sans-serif;--fb:"SB","SBF","X0","X1","X2","X3",sans-serif;--fch:"CH","CHF","X0","X1","X2","X3",sans-serif;--fcb:"CB","CBF","X0","X1","X2","X3",sans-serif;overflow-y:scroll;scrollbar-gutter:stable;font-size:var(--base);background:var(--bg);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* ウィンドウの大きさを変えても、配置と大きさは変えない。せまい時は右側を見切れさせて横スクロールにする（1424px は、幅1440pxの画面からスクロールバーを除いた幅）。
    上下の位置はすべてページの上端からの決まった距離で、画面の高さは使わない。--vh はキャラクターの大きさの基準（編集画面と同じ 900px） */
@@ -175,6 +175,18 @@ a{color:inherit}
 .cwa{border-top:var(--u) solid var(--k);background:var(--w2);padding:3px 11px 4px;line-height:1.4;text-decoration:none;text-align:right}
 .cwa .g-arrow{--d:max(1px,.07em);margin-left:.35em}
 @media (hover:hover){.cws a:hover,.cwa:hover{background:var(--sel);color:#fff}}
+
+/* ===== 最下部のLogのウィンドウ：テキストファイル風。丘（重なり 1）より奥、白い膜より手前 ===== */
+.lw{z-index:0;grid-template-rows:auto auto minmax(0,1fr);font-size:var(--fs);--hide:calc((var(--a0) - var(--y))*1px - var(--hc)*max(1424px,100vw))}
+.lw .tb{gap:7px}
+.lw .tb>.g-doc{--d:1px}
+.lm{display:flex;gap:16px;padding:2px 10px 3px;border-bottom:1px solid var(--k);font-size:.75rem;line-height:1.4}
+.lw .cws{padding:7px 8px calc(7px + clamp(0px,var(--hide),var(--h)*1px - 90px))}
+.lw ul{font-size:inherit}
+.lw li{line-height:1.5}
+.lw li+li{margin-top:6px}
+.ld{display:block;font-size:var(--ds);line-height:1.4}
+.ld:empty{display:none}
 
 /* ===== 最下部の設定資料のウィンドウ：手前の1枚が場所と大きさを決め、残りは --n 枚ぶんずつずれて奥に並ぶ ===== */
 .sw{position:absolute;z-index:5;will-change:transform;--dx:var(--pdx);--dy:var(--pdy);left:calc((100% - var(--w)*1px)*var(--x)/100);bottom:calc(100% - var(--a0)*1px + var(--y)*1px);width:calc(var(--w)*1px)}
